@@ -87,11 +87,26 @@
       "name": "Liam",
       "source_type": "prenom",
       "type": "prenom"
+    },
+    {
+      "name": "Bill",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Billy",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Will",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "01-11": [
     {
-      "name": "Theodosious",
+      "name": "Theodosius",
       "source_type": "saint",
       "type": "saint"
     }
@@ -138,9 +153,14 @@
       "type": "saint"
     },
     {
-      "name": "Abbot",
-      "source_type": "saint",
-      "type": "saint"
+      "name": "Antony",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Tony",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "01-18": [
@@ -239,6 +259,16 @@
       "name": "Titus",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Tim",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Timmy",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "01-27": [
@@ -286,6 +316,16 @@
       "name": "Brigid",
       "source_type": "sainte",
       "type": "sainte"
+    },
+    {
+      "name": "Bridget",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Biddy",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "02-02": [
@@ -529,6 +569,16 @@
       "name": "David",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Dave",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Davy",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "03-02": [
@@ -661,6 +711,16 @@
       "name": "Patrick",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Pat",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Paddy",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "03-18": [
@@ -675,6 +735,16 @@
       "name": "Joseph",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Joe",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Joey",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "03-20": [
@@ -930,6 +1000,11 @@
       "name": "George",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Georgie",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "04-24": [
@@ -1018,6 +1093,11 @@
     },
     {
       "name": "Phillip",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Phil",
       "source_type": "prenom",
       "type": "prenom"
     }
@@ -1427,6 +1507,11 @@
       "name": "Etheldreda",
       "source_type": "sainte",
       "type": "sainte"
+    },
+    {
+      "name": "Audrey",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "06-24": [
@@ -1434,6 +1519,21 @@
       "name": "John the Baptist",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Jack",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Johnny",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Johnnie",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "06-25": [
@@ -1479,6 +1579,11 @@
       "name": "Paul",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Pete",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "06-30": [
@@ -1507,6 +1612,21 @@
       "name": "Thomas",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Tom",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Tommy",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Thom",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "07-04": [
@@ -1587,6 +1707,16 @@
       "name": "Mildred",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Harry",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Hank",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "07-14": [
@@ -1691,6 +1821,21 @@
       "name": "James",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Jim",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Jimmy",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Jamie",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "07-26": [
@@ -1706,6 +1851,21 @@
     },
     {
       "name": "Anna",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Anne",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Annie",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Nancy",
       "source_type": "prenom",
       "type": "prenom"
     }
@@ -1821,6 +1981,11 @@
       "name": "Teresa Benedicta",
       "source_type": "sainte",
       "type": "sainte"
+    },
+    {
+      "name": "Edith",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "08-10": [
@@ -1828,6 +1993,16 @@
       "name": "Lawrence",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Laurence",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Larry",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "08-11": [
@@ -1835,6 +2010,16 @@
       "name": "Clare",
       "source_type": "sainte",
       "type": "sainte"
+    },
+    {
+      "name": "Claire",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Clara",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "08-12": [
@@ -1889,6 +2074,21 @@
       "name": "Helena",
       "source_type": "sainte",
       "type": "sainte"
+    },
+    {
+      "name": "Helen",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ellen",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Nell",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "08-19": [
@@ -2114,6 +2314,31 @@
       "name": "Robert Bellarmine",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Rob",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Bob",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Bobby",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Robbie",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Robin",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "09-18": [
@@ -2142,6 +2367,16 @@
       "name": "Matthew",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Matt",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Matty",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "09-22": [
@@ -2218,6 +2453,16 @@
       "name": "Raphael",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Mike",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Mikey",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "09-30": [
@@ -2261,6 +2506,16 @@
     },
     {
       "name": "Frank",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Fran",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Frankie",
       "source_type": "prenom",
       "type": "prenom"
     }
@@ -2341,6 +2596,26 @@
       "name": "Edward",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Ed",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Eddie",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ted",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Teddy",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "10-14": [
@@ -2515,6 +2790,16 @@
       "name": "Charles Borromeo",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Charlie",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Chuck",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "11-05": [
@@ -2604,6 +2889,21 @@
       "name": "Gertrude",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Maggie",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Meg",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Peggy",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "11-17": [
@@ -2611,6 +2911,31 @@
       "name": "Elizabeth of Hungary",
       "source_type": "sainte",
       "type": "sainte"
+    },
+    {
+      "name": "Liz",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Lizzie",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Beth",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Betty",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Eliza",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "11-18": [
@@ -2687,6 +3012,31 @@
       "name": "Katrina",
       "source_type": "prenom",
       "type": "prenom"
+    },
+    {
+      "name": "Katherine",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Kathryn",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Cathy",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Katie",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Kathy",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "11-26": [
@@ -2732,6 +3082,16 @@
       "name": "Andrew",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Andy",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Drew",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "12-01": [
@@ -2784,6 +3144,21 @@
       "name": "Nicholas",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Nickolas",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Nick",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Nicky",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "12-07": [
@@ -2934,16 +3309,26 @@
       "name": "Stephen",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Steven",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Steve",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Stevie",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "12-27": [
     {
       "name": "John",
-      "source_type": "saint",
-      "type": "saint"
-    },
-    {
-      "name": "Apostle",
       "source_type": "saint",
       "type": "saint"
     }

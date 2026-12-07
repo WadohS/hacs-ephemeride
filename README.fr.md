@@ -11,6 +11,12 @@ Français | [English](README.md)
 
 _Intégration Home Assistant qui expose les commémorations visibles du jour avec des capteurs dédiés pour les saints, saintes, fêtes, dates religieuses, prénoms et autres événements._
 
+**Éphéméride** est une intégration personnalisée **HACS** pour les **fêtes des
+prénoms**, le **saint du jour** et les commémorations d'aujourd'hui et de demain,
+en français, anglais, allemand, espagnol, italien et portugais. Ses calendriers
+locaux alimentent les tableaux de bord et automatisations Home Assistant, avec
+des traditions documentées (*name days*, *Namenstage*, *onomástica*, *onomastico*).
+
 [![Ouvrir dans HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=WadohS&repository=hacs-ephemeride&category=integration)
 
 ![Icône Éphéméride](https://raw.githubusercontent.com/WadohS/hacs-ephemeride/main/custom_components/ephemeride/icon.png)
@@ -139,7 +145,51 @@ automation:
 - Vérification hors ligne : `python3 scripts/validate_french_name_days.py`
 - Tests de régression : `python3 -m unittest discover -s tests -v`
 
+### Prénoms anglais et dates des saints patrons
+
+- [Rapport, convention de calendrier et sources (anglais)](docs/english-name-days-audit.md)
+- Vérification hors ligne : `python3 scripts/validate_english_name_days.py`
+- Les variantes anglaises sont rattachées à des saints patrons documentés, sans prétendre à un calendrier national universel
+
+### Onomastico italien
+
+- [Bilan, traditions italiennes et sources de chaque ajout](docs/italian-name-days-audit.md)
+- Vérification hors ligne : `python3 scripts/validate_italian_name_days.py`
+- Dates italiennes explicitement attestées, dévotions mariales et variantes locales comprises, sans traduction du français
+
+### Onomástica espagnole
+
+- [Bilan, traditions en Espagne et sources de chaque ajout](docs/spanish-name-days-audit.md)
+- Vérification hors ligne : `python3 scripts/validate_spanish_name_days.py`
+- Formes régionales et dévotions mariales documentées ; pas de date fixe arbitraire pour les fêtes mobiles du Rocío
+
+### Namenstage allemands
+
+- [Bilan, usages catholiques allemands et sources de chaque ajout](docs/german-name-days-audit.md)
+- Vérification hors ligne : `python3 scripts/validate_german_name_days.py`
+- Formes explicitement attestées par le diocèse d'Augsbourg ; dates germanophones de Matthias et Elisabeth conservées
+
+### Prénoms portugais
+
+- [Bilan, prénoms de dévotion au Portugal et limites des sources](docs/portuguese-name-days-audit.md)
+- Vérification hors ligne : `python3 scripts/validate_portuguese_name_days.py`
+- Référence portugaise ; jours onomastiques explicites distingués des rattachements mariaux documentés
+
+### Bilan des six calendriers de prénoms
+
+- [Résultats consolidés, conventions et incertitudes restantes](docs/name-days-overview.md)
+- Tous les validateurs et tests hors ligne : `python3 scripts/validate_name_days.py`
+- Passes d'enrichissement documentées, sans prétendre à un audit historique exhaustif
+
 ## Changelog
+
+### Version 1.4.8
+- Ajout de 235 associations prénom/date documentées : anglais (79), allemand (69), italien (40), espagnol (33) et portugais (14).
+- Conservation des traditions locales et distinction entre prénoms, saints et fêtes mariales.
+- Correction de Theodosious en Theodosius en anglais et retrait des titres isolés Abbot/Apostle.
+- Sources, conventions et incertitudes documentées pour les six langues.
+- Commande unique de validation hors ligne et couverture portée à 76 tests.
+- Aucun changement de capteur ou d'identifiant d'entité ; limite d'affichage à cinq noms conservée.
 
 ### Version 1.4.7
 - Ajout d'Ambre le 7 décembre et de 86 entrées de prénoms français sourcées sur 64 dates

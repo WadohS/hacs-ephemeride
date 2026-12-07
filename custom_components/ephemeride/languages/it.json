@@ -79,6 +79,21 @@
       "name": "Befana",
       "source_type": "fete",
       "type": "fete"
+    },
+    {
+      "name": "Gaspare",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Baldassarre",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Melchiorre",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "01-07": [
@@ -89,6 +104,11 @@
     },
     {
       "name": "Raimondo",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Luciano",
       "source_type": "prenom",
       "type": "prenom"
     }
@@ -238,6 +258,11 @@
       "name": "Liberata",
       "source_type": "prenom",
       "type": "prenom"
+    },
+    {
+      "name": "Beatrice",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "01-19": [
@@ -339,6 +364,11 @@
       "name": "Tito",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Paola",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "01-27": [
@@ -419,6 +449,11 @@
       "name": "Geminiano",
       "source_type": "prenom",
       "type": "prenom"
+    },
+    {
+      "name": "Marcella",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "02-01": [
@@ -479,6 +514,11 @@
       "name": "Agata",
       "source_type": "sainte",
       "type": "sainte"
+    },
+    {
+      "name": "Alice",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "02-06": [
@@ -617,6 +657,11 @@
       "name": "Valentino",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Valentina",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "02-15": [
@@ -1046,6 +1091,11 @@
     },
     {
       "name": "Cirillo",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Salvatore",
       "source_type": "prenom",
       "type": "prenom"
     }
@@ -1615,6 +1665,11 @@
       "name": "Giacomo",
       "source_type": "prenom",
       "type": "prenom"
+    },
+    {
+      "name": "Viola",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "05-04": [
@@ -1896,6 +1951,11 @@
       "name": "Vittorio",
       "source_type": "prenom",
       "type": "prenom"
+    },
+    {
+      "name": "Giulia",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "05-22": [
@@ -1906,6 +1966,11 @@
     },
     {
       "name": "Rita",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Giulia",
       "source_type": "prenom",
       "type": "prenom"
     }
@@ -2168,6 +2233,11 @@
       "name": "Barnaba",
       "source_type": "sainte",
       "type": "sainte"
+    },
+    {
+      "name": "Alice",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "06-12": [
@@ -2683,6 +2753,26 @@
       "name": "Vitaliano",
       "source_type": "prenom",
       "type": "prenom"
+    },
+    {
+      "name": "Carmela",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Carmelo",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Carmine",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Carmen",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "07-17": [
@@ -2710,6 +2800,16 @@
     },
     {
       "name": "Giusta",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Federico",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Federica",
       "source_type": "prenom",
       "type": "prenom"
     }
@@ -2826,6 +2926,11 @@
       "name": "Giacomo",
       "source_type": "prenom",
       "type": "prenom"
+    },
+    {
+      "name": "Valentina",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "07-26": [
@@ -2870,6 +2975,11 @@
       "name": "Pantaleone",
       "source_type": "prenom",
       "type": "prenom"
+    },
+    {
+      "name": "Natalia",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "07-28": [
@@ -2909,6 +3019,11 @@
     },
     {
       "name": "Pietro",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Donatella",
       "source_type": "prenom",
       "type": "prenom"
     }
@@ -3015,6 +3130,11 @@
       "name": "Trasfigurazione del Signore",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Salvatore",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "08-07": [
@@ -3044,6 +3164,11 @@
       "name": "Domenico di Guzman",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Domenico",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "08-09": [
@@ -3088,6 +3213,16 @@
     },
     {
       "name": "Chiara",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Clara",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Susanna",
       "source_type": "prenom",
       "type": "prenom"
     }
@@ -3690,6 +3825,11 @@
       "name": "Mamiliano",
       "source_type": "prenom",
       "type": "prenom"
+    },
+    {
+      "name": "Addolorata",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "09-16": [
@@ -3764,6 +3904,11 @@
     },
     {
       "name": "Eumenio",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Arianna",
       "source_type": "prenom",
       "type": "prenom"
     }
@@ -3950,6 +4095,11 @@
       "name": "Gerolamo",
       "source_type": "prenom",
       "type": "prenom"
+    },
+    {
+      "name": "Rachele",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "10-01": [
@@ -4042,6 +4192,11 @@
     },
     {
       "name": "Rosario",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Rosaria",
       "source_type": "prenom",
       "type": "prenom"
     }
@@ -4644,6 +4799,11 @@
       "name": "Procolo",
       "source_type": "prenom",
       "type": "prenom"
+    },
+    {
+      "name": "Greta",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "11-17": [
@@ -4659,6 +4819,11 @@
     },
     {
       "name": "Gregorio",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Elisa",
       "source_type": "prenom",
       "type": "prenom"
     }
@@ -4939,6 +5104,11 @@
       "name": "Nicola",
       "source_type": "prenom",
       "type": "prenom"
+    },
+    {
+      "name": "Nicole",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "12-07": [
@@ -4946,6 +5116,11 @@
       "name": "Ambrogio",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Aurora",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "12-08": [
@@ -4956,6 +5131,11 @@
     },
     {
       "name": "Immacolata",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Concetta",
       "source_type": "prenom",
       "type": "prenom"
     }
@@ -5038,6 +5218,11 @@
     },
     {
       "name": "Venanzio",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Noemi",
       "source_type": "prenom",
       "type": "prenom"
     }
@@ -5148,6 +5333,11 @@
       "name": "Giovanni",
       "source_type": "prenom",
       "type": "prenom"
+    },
+    {
+      "name": "Vittoria",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "12-24": [
@@ -5187,6 +5377,16 @@
     },
     {
       "name": "Santo",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Stefano",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Stefania",
       "source_type": "prenom",
       "type": "prenom"
     }

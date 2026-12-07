@@ -586,6 +586,21 @@
       "name": "Benedita",
       "source_type": "sainte",
       "type": "sainte"
+    },
+    {
+      "name": "Lurdes",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Maria de Lurdes",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Maria de Lourdes",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "02-12": [
@@ -1765,6 +1780,11 @@
       "name": "Nossa Senhora",
       "source_type": "fete",
       "type": "fete"
+    },
+    {
+      "name": "Maria de Fátima",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "05-14": [
@@ -2448,6 +2468,16 @@
       "name": "Isaías",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Goreti",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Maria Goreti",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "07-07": [
@@ -2558,6 +2588,11 @@
       "name": "Nossa Senhora do Carmo",
       "source_type": "fete",
       "type": "fete"
+    },
+    {
+      "name": "Carmo",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "07-17": [
@@ -2843,6 +2878,11 @@
       "name": "Oswaldo",
       "source_type": "prenom",
       "type": "prenom"
+    },
+    {
+      "name": "Neves",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "08-06": [
@@ -2993,6 +3033,11 @@
       "name": "Maria",
       "source_type": "sainte",
       "type": "sainte"
+    },
+    {
+      "name": "Maria da Assunção",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "08-16": [
@@ -3291,6 +3336,11 @@
       "name": "Adriano",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Natividade",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "09-09": [
@@ -3370,6 +3420,11 @@
       "name": "Nossa Senhora das Dores",
       "source_type": "fete",
       "type": "fete"
+    },
+    {
+      "name": "Dores",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "09-16": [
@@ -3689,6 +3744,11 @@
       "name": "Marcos",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Rosário",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "10-08": [
@@ -4503,6 +4563,16 @@
       "name": "Imaculada Conceição",
       "source_type": "fete",
       "type": "fete"
+    },
+    {
+      "name": "Conceição",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Maria da Conceição",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "12-09": [

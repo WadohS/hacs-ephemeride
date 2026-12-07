@@ -231,6 +231,21 @@
       "name": "Rosalind",
       "source_type": "sainte",
       "type": "sainte"
+    },
+    {
+      "name": "Toni",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Antonie",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Tonia",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "01-18": [
@@ -280,6 +295,26 @@
     },
     {
       "name": "Paula",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Bastian",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Basti",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Wastl",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Sebi",
       "source_type": "prenom",
       "type": "prenom"
     }
@@ -727,6 +762,26 @@
       "name": "Matthias",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Mats",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Mattes",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Mathis",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Thies",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "02-25": [
@@ -1033,6 +1088,16 @@
     },
     {
       "name": "Joseph",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Sepp",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Jupp",
       "source_type": "prenom",
       "type": "prenom"
     }
@@ -1550,6 +1615,21 @@
     },
     {
       "name": "Robert",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Kathrin",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Karin",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Karina",
       "source_type": "prenom",
       "type": "prenom"
     }
@@ -2289,6 +2369,31 @@
       "name": "Johannes der Täufer",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Johann",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Hans",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Hannes",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Jan",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Yannik",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "06-25": [
@@ -2513,6 +2618,21 @@
       "name": "Benedikt",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Ben",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Benny",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Bendix",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "07-12": [
@@ -2545,6 +2665,31 @@
     },
     {
       "name": "Kunigunde",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Heinz",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Heiner",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Henning",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Hendrik",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Henrike",
       "source_type": "prenom",
       "type": "prenom"
     }
@@ -2680,6 +2825,21 @@
       "name": "Verena",
       "source_type": "sainte",
       "type": "sainte"
+    },
+    {
+      "name": "Lena",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Magda",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Magdalene",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "07-23": [
@@ -3039,6 +3199,26 @@
       "name": "Helene",
       "source_type": "prenom",
       "type": "prenom"
+    },
+    {
+      "name": "Elena",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ellen",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Nele",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Lene",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "08-19": [
@@ -3349,6 +3529,36 @@
       "name": "Maria Namen",
       "source_type": "fete",
       "type": "fete"
+    },
+    {
+      "name": "Marie",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Mia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Maja",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Miriam",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Maike",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Mareike",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "09-13": [
@@ -3472,6 +3682,16 @@
       "name": "Deborah",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Jonas",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Jonah",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "09-22": [
@@ -3578,6 +3798,26 @@
       "name": "Raphael",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Mike",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Maik",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Michelle",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Michaela",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "09-30": [
@@ -4132,6 +4372,11 @@
       "name": "Andreas",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Leon",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "11-11": [
@@ -4240,6 +4485,41 @@
       "name": "Lisa",
       "source_type": "sainte",
       "type": "sainte"
+    },
+    {
+      "name": "Elisa",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ella",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Elsa",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Elsbeth",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Lisbeth",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Bettina",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ilse",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "11-20": [
@@ -4370,6 +4650,26 @@
       "name": "Friederike",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Fritz",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Fred",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Friedel",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Rike",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "11-30": [
@@ -4464,6 +4764,31 @@
       "name": "Denise",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Niklas",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Niko",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Niels",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Klaus",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Nicole",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "12-07": [
@@ -4709,6 +5034,26 @@
       "name": "Stephanie",
       "source_type": "saint",
       "type": "saint"
+    },
+    {
+      "name": "Stefan",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Steffen",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Stefanie",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Steffi",
+      "source_type": "prenom",
+      "type": "prenom"
     }
   ],
   "12-27": [
