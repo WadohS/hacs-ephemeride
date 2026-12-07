@@ -1,9 +1,14 @@
-# Bilan des six calendriers de prénoms
+# Bilan des six calendriers de prénoms initiaux
 
-État local du 7 décembre 2026. Les **six langues disponibles ont une passe
+État de la version 1.4.8, le 7 décembre 2026. Les **six langues initiales ont une passe
 documentée**, avec des sources, un validateur hors ligne et des tests de
 régression. Cela clôt la première série d'enrichissements linguistiques,
 **pas un audit historique exhaustif de chaque entrée**.
+
+Le polonais ajouté ensuite dispose d'un [bilan séparé](polish-name-days-audit.md).
+Le roumain dispose également d'un [bilan séparé](romanian-name-days-audit.md).
+L'intégration prend désormais en charge huit langues ; les chiffres ci-dessous
+décrivent les six passes initiales.
 
 ## Résultats
 
@@ -60,7 +65,7 @@ dans le seul but d'uniformiser les fichiers.
 
 ## Vérification finale et Home Assistant
 
-Une commande lance les sept validateurs (structure générale et six langues)
+Une commande lance les neuf validateurs (structure générale et huit langues)
 ainsi que la suite de tests :
 
 ```sh

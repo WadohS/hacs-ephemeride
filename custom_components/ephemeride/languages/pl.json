@@ -1,0 +1,4374 @@
+{
+  "01-01": [
+    {
+      "name": "Mieczysław",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Mieszko",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Świętej Bożej Rodzicielki Maryi",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "01-02": [
+    {
+      "name": "Izydor",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Makary",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-03": [
+    {
+      "name": "Danuta",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Genowefa",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-04": [
+    {
+      "name": "Aniela",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Eugeniusz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-05": [
+    {
+      "name": "Edward",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Szymon",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-06": [
+    {
+      "name": "Kacper",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Melchior",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Baltazar",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Objawienie Pańskie",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "01-07": [
+    {
+      "name": "Julian",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Lucjan",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-08": [
+    {
+      "name": "Seweryn",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Teofil",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-09": [
+    {
+      "name": "Weronika",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Julian",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-10": [
+    {
+      "name": "Jan",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Wilhelm",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-11": [
+    {
+      "name": "Matylda",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Honorata",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-12": [
+    {
+      "name": "Benedykt",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Arkadiusz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-13": [
+    {
+      "name": "Weronika",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Bogumiła",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-14": [
+    {
+      "name": "Feliks",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Hilary",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-15": [
+    {
+      "name": "Paweł",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Izydor",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-16": [
+    {
+      "name": "Marceli",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Włodzimierz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-17": [
+    {
+      "name": "Antoni",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Rościsław",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-18": [
+    {
+      "name": "Piotr",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Małgorzata",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-19": [
+    {
+      "name": "Henryk",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Mariusz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-20": [
+    {
+      "name": "Fabian",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Sebastian",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-21": [
+    {
+      "name": "Agnieszka",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Jarosław",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-22": [
+    {
+      "name": "Anastazy",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-23": [
+    {
+      "name": "Ildefons",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Rajmund",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-24": [
+    {
+      "name": "Felicja",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Tymoteusz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-25": [
+    {
+      "name": "Paweł",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Miłosz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-26": [
+    {
+      "name": "Seweryn",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Paulina",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-27": [
+    {
+      "name": "Jan",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Przybysław",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-28": [
+    {
+      "name": "Walery",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Radomir",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-29": [
+    {
+      "name": "Zdzisław",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Franciszek",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-30": [
+    {
+      "name": "Maciej",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Martyna",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "01-31": [
+    {
+      "name": "Jan",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Marcelina",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-01": [
+    {
+      "name": "Brygida",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ignacy",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-02": [
+    {
+      "name": "Maria",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Mirosław",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ofiarowanie Pańskie",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "02-03": [
+    {
+      "name": "Błażej",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Hipolit",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-04": [
+    {
+      "name": "Andrzej",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Weronika",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-05": [
+    {
+      "name": "Agata",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Adelajda",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-06": [
+    {
+      "name": "Dorota",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Tytus",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-07": [
+    {
+      "name": "Ryszard",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Romuald",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-08": [
+    {
+      "name": "Jan",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Piotr",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-09": [
+    {
+      "name": "Cyryl",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Apolonia",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-10": [
+    {
+      "name": "Jacek",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Scholastyka",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-11": [
+    {
+      "name": "Łazarz",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Maria",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-12": [
+    {
+      "name": "Eulalia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Modest",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-13": [
+    {
+      "name": "Grzegorz",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Katarzyna",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-14": [
+    {
+      "name": "Walenty",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Metody",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-15": [
+    {
+      "name": "Faustyn",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Józef",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-16": [
+    {
+      "name": "Danuta",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Juliana",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-17": [
+    {
+      "name": "Donat",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Łukasz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-18": [
+    {
+      "name": "Konstancja",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-19": [
+    {
+      "name": "Konrad",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Arnold",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-20": [
+    {
+      "name": "Leon",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ludomił",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-21": [
+    {
+      "name": "Eleonora",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Feliks",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-22": [
+    {
+      "name": "Marta",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Małgorzata",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-23": [
+    {
+      "name": "Romana",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Damian",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-24": [
+    {
+      "name": "Maciej",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-25": [
+    {
+      "name": "Wiktor",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Cezary",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-26": [
+    {
+      "name": "Mirosław",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Aleksander",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-27": [
+    {
+      "name": "Gabriel",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Anastazja",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-28": [
+    {
+      "name": "Teofil",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Makary",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "02-29": [
+    {
+      "name": "Oswald",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Antonia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "August",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-01": [
+    {
+      "name": "Antonina",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Radosław",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-02": [
+    {
+      "name": "Helena",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Paweł",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-03": [
+    {
+      "name": "Tycjan",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Kunegunda",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-04": [
+    {
+      "name": "Kazimierz",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Łucja",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-05": [
+    {
+      "name": "Fryderyk",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Wacław",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-06": [
+    {
+      "name": "Róża",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Wiktor",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-07": [
+    {
+      "name": "Paweł",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Tomasz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-08": [
+    {
+      "name": "Beata",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-09": [
+    {
+      "name": "Katarzyna",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Franciszka",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-10": [
+    {
+      "name": "Cyprian",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Marceli",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-11": [
+    {
+      "name": "Konstanty",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Benedykt",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-12": [
+    {
+      "name": "Bernard",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Grzegorz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-13": [
+    {
+      "name": "Bożena",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Krystyna",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-14": [
+    {
+      "name": "Leon",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Matylda",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-15": [
+    {
+      "name": "Ludwika",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Klemens",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-16": [
+    {
+      "name": "Izabela",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Hilary",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-17": [
+    {
+      "name": "Zbigniew",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Patryk",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-18": [
+    {
+      "name": "Cyryl",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Edward",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-19": [
+    {
+      "name": "Józef",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Bogdan",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-20": [
+    {
+      "name": "Eufemia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Klaudia",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-21": [
+    {
+      "name": "Benedykt",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Lubomir",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-22": [
+    {
+      "name": "Bogusław",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Katarzyna",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-23": [
+    {
+      "name": "Feliks",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Pelagia",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-24": [
+    {
+      "name": "Marek",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Gabriel",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-25": [
+    {
+      "name": "Maria",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Wieńczysław",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-26": [
+    {
+      "name": "Teodor",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Emanuel",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-27": [
+    {
+      "name": "Lidia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ernest",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-28": [
+    {
+      "name": "Aniela",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Sykstus",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-29": [
+    {
+      "name": "Wiktor",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Eustachy",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-30": [
+    {
+      "name": "Amelia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Jan",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "03-31": [
+    {
+      "name": "Balbina",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-01": [
+    {
+      "name": "Zbigniew",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Grażyna",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-02": [
+    {
+      "name": "Franciszek",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Władysław",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-03": [
+    {
+      "name": "Ryszard",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Pankracy",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-04": [
+    {
+      "name": "Wacław",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Izydor",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-05": [
+    {
+      "name": "Irena",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Wincenty",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-06": [
+    {
+      "name": "Celestyn",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Wilhelm",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-07": [
+    {
+      "name": "Donat",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Rufin",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-08": [
+    {
+      "name": "Dionizy",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "January",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-09": [
+    {
+      "name": "Maria",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Marceli",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-10": [
+    {
+      "name": "Michał",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Makary",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-11": [
+    {
+      "name": "Leon",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Filip",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-12": [
+    {
+      "name": "Juliusz",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Wiktor",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-13": [
+    {
+      "name": "Przemysław",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Hermenegilda",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-14": [
+    {
+      "name": "Justyna",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Walerian",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-15": [
+    {
+      "name": "Anastazja",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Bazyli",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-16": [
+    {
+      "name": "Julia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Benedykt",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-17": [
+    {
+      "name": "Robert",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Patrycy",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-18": [
+    {
+      "name": "Bogusława",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Bogumiła",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-19": [
+    {
+      "name": "Adolf",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Tymon",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-20": [
+    {
+      "name": "Czesław",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Agnieszka",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-21": [
+    {
+      "name": "Feliks",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Anzelm",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-22": [
+    {
+      "name": "Leon",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Łukasz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-23": [
+    {
+      "name": "Jerzy",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Wojciech",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-24": [
+    {
+      "name": "Grzegorz",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Aleksander",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-25": [
+    {
+      "name": "Marek",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Jarosław",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-26": [
+    {
+      "name": "Maria",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Marceli",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-27": [
+    {
+      "name": "Zyta",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Teofil",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-28": [
+    {
+      "name": "Paweł",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Waleria",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-29": [
+    {
+      "name": "Piotr",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Paweł",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "04-30": [
+    {
+      "name": "Marian",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Katarzyna",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-01": [
+    {
+      "name": "Józef",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Filip",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-02": [
+    {
+      "name": "Anatol",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Zygmunt",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-03": [
+    {
+      "name": "Maria",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Aleksander",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-04": [
+    {
+      "name": "Monika",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Florian",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-05": [
+    {
+      "name": "Irena",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Waldemar",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-06": [
+    {
+      "name": "Jan",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Judyta",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-07": [
+    {
+      "name": "Gizela",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-08": [
+    {
+      "name": "Stanisław",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Dezyderia",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-09": [
+    {
+      "name": "Bożydar",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Grzegorz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-10": [
+    {
+      "name": "Izydor",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Antonina",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-11": [
+    {
+      "name": "Franciszek",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Jakub",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-12": [
+    {
+      "name": "Dominik",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Pankracy",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-13": [
+    {
+      "name": "Robert",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Serwacy",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-14": [
+    {
+      "name": "Bonifacy",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Dobiesław",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-15": [
+    {
+      "name": "Zofia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Jan",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-16": [
+    {
+      "name": "Andrzej",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Wieńczysław",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-17": [
+    {
+      "name": "Weronika",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Sławomir",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-18": [
+    {
+      "name": "Feliks",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Aleksandra",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-19": [
+    {
+      "name": "Piotr",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Mikołaj",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-20": [
+    {
+      "name": "Bernard",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Bazyli",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-21": [
+    {
+      "name": "Wiktor",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Tymoteusz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-22": [
+    {
+      "name": "Julia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Helena",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-23": [
+    {
+      "name": "Iwona",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Dezydery",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-24": [
+    {
+      "name": "Joanna",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Zuzanna",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-25": [
+    {
+      "name": "Urban",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Grzegorz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-26": [
+    {
+      "name": "Filip",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Paulina",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-27": [
+    {
+      "name": "Jan",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Juliusz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-28": [
+    {
+      "name": "Augustyn",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Jaromir",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-29": [
+    {
+      "name": "Teodozja",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Magdalena",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-30": [
+    {
+      "name": "Feliks",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ferdynand",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "05-31": [
+    {
+      "name": "Aniela",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Petronela",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-01": [
+    {
+      "name": "Jakub",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Konrad",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-02": [
+    {
+      "name": "Erazm",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Marianna",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-03": [
+    {
+      "name": "Leszek",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Klotylda",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-04": [
+    {
+      "name": "Karol",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Franciszek",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-05": [
+    {
+      "name": "Waleria",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Bonifacy",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-06": [
+    {
+      "name": "Paulina",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Laura",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-07": [
+    {
+      "name": "Robert",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Wiesław",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-08": [
+    {
+      "name": "Maksym",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Medard",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-09": [
+    {
+      "name": "Pelagia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Felicjan",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-10": [
+    {
+      "name": "Bogumił",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Małgorzata",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-11": [
+    {
+      "name": "Barnaba",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Feliks",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-12": [
+    {
+      "name": "Jan",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Onufry",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-13": [
+    {
+      "name": "Lucjan",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Antoni",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-14": [
+    {
+      "name": "Walery",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Bazyli",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-15": [
+    {
+      "name": "Wit",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Jolanta",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-16": [
+    {
+      "name": "Alina",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Justyna",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-17": [
+    {
+      "name": "Laura",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Adolf",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-18": [
+    {
+      "name": "Marek",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Elżbieta",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-19": [
+    {
+      "name": "Gerwazy",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Protazy",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-20": [
+    {
+      "name": "Bogna",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Florentyna",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-21": [
+    {
+      "name": "Alicja",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Alojzy",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-22": [
+    {
+      "name": "Paulina",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Flawiusz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-23": [
+    {
+      "name": "Wanda",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Zenon",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-24": [
+    {
+      "name": "Jan",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Danuta",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-25": [
+    {
+      "name": "Łucja",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Wilhelm",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-26": [
+    {
+      "name": "Jan",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Paweł",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-27": [
+    {
+      "name": "Maria",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Władysław",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-28": [
+    {
+      "name": "Leon",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ireneusz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-29": [
+    {
+      "name": "Piotr",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Paweł",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "06-30": [
+    {
+      "name": "Emilia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Lucyna",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-01": [
+    {
+      "name": "Halina",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Marian",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-02": [
+    {
+      "name": "Maria",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Urban",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-03": [
+    {
+      "name": "Jacek",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Anatol",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-04": [
+    {
+      "name": "Teodor",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Innocenty",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-05": [
+    {
+      "name": "Karolina",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Antoni",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-06": [
+    {
+      "name": "Łucja",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Dominik",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-07": [
+    {
+      "name": "Cyryl",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Metody",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-08": [
+    {
+      "name": "Elżbieta",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Prokop",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-09": [
+    {
+      "name": "Zenon",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Weronika",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-10": [
+    {
+      "name": "Filip",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Amelia",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-11": [
+    {
+      "name": "Olga",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Pelagia",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-12": [
+    {
+      "name": "Jan",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-13": [
+    {
+      "name": "Ernest",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Małgorzata",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-14": [
+    {
+      "name": "Marcelina",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Bonawentura",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-15": [
+    {
+      "name": "Henryk",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Włodzimierz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-16": [
+    {
+      "name": "Maria",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Benedykt",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-17": [
+    {
+      "name": "Bogdan",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Aleksy",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-18": [
+    {
+      "name": "Kamil",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Szymon",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-19": [
+    {
+      "name": "Wincenty",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-20": [
+    {
+      "name": "Czesław",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Hieronim",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-21": [
+    {
+      "name": "Daniel",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Andrzej",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-22": [
+    {
+      "name": "Magdalena",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Bolesław",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-23": [
+    {
+      "name": "Bogna",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Apolinary",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-24": [
+    {
+      "name": "Kinga",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Krystyna",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-25": [
+    {
+      "name": "Jakub",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Krzysztof",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-26": [
+    {
+      "name": "Anna",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Mirosława",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-27": [
+    {
+      "name": "Julia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Natalia",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-28": [
+    {
+      "name": "Wiktor",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Innocenty",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-29": [
+    {
+      "name": "Marta",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Olaf",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-30": [
+    {
+      "name": "Julita",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "07-31": [
+    {
+      "name": "Ignacy",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Helena",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-01": [
+    {
+      "name": "Piotr",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Justyna",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-02": [
+    {
+      "name": "Gustaw",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-03": [
+    {
+      "name": "Lidia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "August",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-04": [
+    {
+      "name": "Dominik",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Protazy",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-05": [
+    {
+      "name": "Maria",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Stanisława",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-06": [
+    {
+      "name": "Sława",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Jakub",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-07": [
+    {
+      "name": "Dorota",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Kajetan",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-08": [
+    {
+      "name": "Emil",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Cyryl",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-09": [
+    {
+      "name": "Roman",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Romuald",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-10": [
+    {
+      "name": "Borys",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Wawrzyniec",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-11": [
+    {
+      "name": "Zuzanna",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Filomena",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-12": [
+    {
+      "name": "Klara",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Hilary",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-13": [
+    {
+      "name": "Hipolit",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Diana",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-14": [
+    {
+      "name": "Alfred",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Euzebiusz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-15": [
+    {
+      "name": "Maria",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Napoleon",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Wniebowzięcie Najświętszej Maryi Panny",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "08-16": [
+    {
+      "name": "Roch",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Joachim",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-17": [
+    {
+      "name": "Jacek",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Miron",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-18": [
+    {
+      "name": "Helena",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Bronisława",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-19": [
+    {
+      "name": "Bolesław",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Julian",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-20": [
+    {
+      "name": "Bernard",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Sobiesław",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-21": [
+    {
+      "name": "Joanna",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Franciszka",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-22": [
+    {
+      "name": "Cezary",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Tymoteusz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-23": [
+    {
+      "name": "Filip",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Apolinary",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-24": [
+    {
+      "name": "Jerzy",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Bartłomiej",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-25": [
+    {
+      "name": "Ludwik",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Luiza",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-26": [
+    {
+      "name": "Maria",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Zefiryna",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Najświętszej Maryi Panny Częstochowskiej",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "08-27": [
+    {
+      "name": "Józef",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Monika",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-28": [
+    {
+      "name": "Augustyn",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Patrycja",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-29": [
+    {
+      "name": "Sabina",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Jan",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-30": [
+    {
+      "name": "Róża",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Szczęsny",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "08-31": [
+    {
+      "name": "Bogdan",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Rajmund",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-01": [
+    {
+      "name": "Bronisław",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Idzi",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-02": [
+    {
+      "name": "Stefan",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Julian",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-03": [
+    {
+      "name": "Izabela",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Szymon",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-04": [
+    {
+      "name": "Rozalia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Róża",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-05": [
+    {
+      "name": "Dorota",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Wawrzyniec",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-06": [
+    {
+      "name": "Beata",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Eugeniusz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-07": [
+    {
+      "name": "Regina",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Melchior",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-08": [
+    {
+      "name": "Maria",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Adrianna",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-09": [
+    {
+      "name": "Piotr",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Mikołaj",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-10": [
+    {
+      "name": "Bernard",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Sobiesław",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-11": [
+    {
+      "name": "Jacek",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Piotr",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-12": [
+    {
+      "name": "Maria",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-13": [
+    {
+      "name": "Filip",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Eugenia",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-14": [
+    {
+      "name": "Cyprian",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Bernard",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-15": [
+    {
+      "name": "Albin",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Nikodem",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-16": [
+    {
+      "name": "Edyta",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Kornel",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-17": [
+    {
+      "name": "Justyn",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Franciszka",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-18": [
+    {
+      "name": "Irena",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Józef",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-19": [
+    {
+      "name": "January",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Konstancja",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-20": [
+    {
+      "name": "Filipina",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Eustachy",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-21": [
+    {
+      "name": "Hipolit",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Mateusz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-22": [
+    {
+      "name": "Tomasz",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Maurycy",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-23": [
+    {
+      "name": "Tekla",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Bogusław",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-24": [
+    {
+      "name": "Gerard",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Teodor",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-25": [
+    {
+      "name": "Aurelia",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-26": [
+    {
+      "name": "Justyna",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Cyprian",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-27": [
+    {
+      "name": "Kosma",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Damian",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-28": [
+    {
+      "name": "Marek",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Wacław",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-29": [
+    {
+      "name": "Michał",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Michalina",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "09-30": [
+    {
+      "name": "Zofia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Hieronim",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-01": [
+    {
+      "name": "Danuta",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Remigiusz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-02": [
+    {
+      "name": "Teofil",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Dionizy",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-03": [
+    {
+      "name": "Gerard",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Teresa",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-04": [
+    {
+      "name": "Rozalia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Franciszek",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-05": [
+    {
+      "name": "Apolinary",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Placyd",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-06": [
+    {
+      "name": "Artur",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-07": [
+    {
+      "name": "Maria",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Marek",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-08": [
+    {
+      "name": "Pelagia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Brygida",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-09": [
+    {
+      "name": "Ludwik",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Dionizy",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-10": [
+    {
+      "name": "Paulina",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Franciszek",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-11": [
+    {
+      "name": "Emil",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Aldona",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-12": [
+    {
+      "name": "Eustachy",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Maksymilian",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-13": [
+    {
+      "name": "Edward",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Teofil",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-14": [
+    {
+      "name": "Bernard",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Fortunata",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-15": [
+    {
+      "name": "Teresa",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Jadwiga",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-16": [
+    {
+      "name": "Gaweł",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ambroży",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-17": [
+    {
+      "name": "Wiktor",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Małgorzata",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-18": [
+    {
+      "name": "Łukasz",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Julian",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-19": [
+    {
+      "name": "Piotr",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ziemowit",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-20": [
+    {
+      "name": "Irena",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Kleopatra",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-21": [
+    {
+      "name": "Urszula",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Hilary",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-22": [
+    {
+      "name": "Filip",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Kordula",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-23": [
+    {
+      "name": "Teodor",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Seweryn",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-24": [
+    {
+      "name": "Rafał",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Marcin",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-25": [
+    {
+      "name": "Kryspin",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Inga",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-26": [
+    {
+      "name": "Lucjan",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ewaryst",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-27": [
+    {
+      "name": "Sabina",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Iwona",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-28": [
+    {
+      "name": "Szymon",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Tadeusz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-29": [
+    {
+      "name": "Euzebia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Narcyz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-30": [
+    {
+      "name": "Zenobia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Przemysław",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "10-31": [
+    {
+      "name": "Urban",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "August",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-01": [
+    {
+      "name": "Seweryn",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Wiktoryna",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Wszystkich Świętych",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "11-02": [
+    {
+      "name": "Bohdan",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Bożydar",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-03": [
+    {
+      "name": "Sylwia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Hubert",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-04": [
+    {
+      "name": "Karol",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Olgierd",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-05": [
+    {
+      "name": "Sławomir",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Elżbieta",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-06": [
+    {
+      "name": "Feliks",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Leonard",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-07": [
+    {
+      "name": "Antoni",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ernest",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-08": [
+    {
+      "name": "Sewer",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-09": [
+    {
+      "name": "Ursyn",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Teodor",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-10": [
+    {
+      "name": "Andrzej",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ludomir",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-11": [
+    {
+      "name": "Bartłomiej",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Marcin",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-12": [
+    {
+      "name": "Renata",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Witold",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-13": [
+    {
+      "name": "Stanisław",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Mikołaj",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-14": [
+    {
+      "name": "Serafin",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Roger",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-15": [
+    {
+      "name": "Albert",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Leopold",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-16": [
+    {
+      "name": "Gertruda",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Edmund",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-17": [
+    {
+      "name": "Grzegorz",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Salomea",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-18": [
+    {
+      "name": "Aniela",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Roman",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-19": [
+    {
+      "name": "Elżbieta",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Seweryn",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-20": [
+    {
+      "name": "Feliks",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Anatol",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-21": [
+    {
+      "name": "Janusz",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Konrad",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-22": [
+    {
+      "name": "Marek",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Cecylia",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-23": [
+    {
+      "name": "Klemens",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Amelia",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-24": [
+    {
+      "name": "Jan",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Flora",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-25": [
+    {
+      "name": "Erazm",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Katarzyna",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-26": [
+    {
+      "name": "Konrad",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Sylwester",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-27": [
+    {
+      "name": "Walerian",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Maksymilian",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-28": [
+    {
+      "name": "Grzegorz",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Zdzisław",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-29": [
+    {
+      "name": "Błażej",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Saturnin",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "11-30": [
+    {
+      "name": "Andrzej",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Konstanty",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-01": [
+    {
+      "name": "Natalia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Eligiusz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-02": [
+    {
+      "name": "Paulina",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Balbina",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-03": [
+    {
+      "name": "Franciszek",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ksawery",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-04": [
+    {
+      "name": "Barbara",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Piotr",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-05": [
+    {
+      "name": "Kryspin",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Saba",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-06": [
+    {
+      "name": "Mikołaj",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Emilian",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-07": [
+    {
+      "name": "Marcin",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ambroży",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-08": [
+    {
+      "name": "Maria",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Wirgiliusz",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Niepokalane Poczęcie Najświętszej Maryi Panny",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "12-09": [
+    {
+      "name": "Wiesława",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Leokadia",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-10": [
+    {
+      "name": "Julia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Daniel",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-11": [
+    {
+      "name": "Damazy",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Waldemar",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-12": [
+    {
+      "name": "Adelajda",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Aleksander",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-13": [
+    {
+      "name": "Łucja",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Otylia",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-14": [
+    {
+      "name": "Alfred",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Izydor",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-15": [
+    {
+      "name": "Celina",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Walerian",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-16": [
+    {
+      "name": "Euzebiusz",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Zdzisława",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-17": [
+    {
+      "name": "Olimpia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Łazarz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-18": [
+    {
+      "name": "Gracjan",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Bogusław",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-19": [
+    {
+      "name": "Urban",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Dariusz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-20": [
+    {
+      "name": "Bogumił",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Dominik",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-21": [
+    {
+      "name": "Tomasz",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Tomisław",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-22": [
+    {
+      "name": "Zenon",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Honorata",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-23": [
+    {
+      "name": "Wiktoria",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Sławomira",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-24": [
+    {
+      "name": "Adam",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ewa",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-25": [
+    {
+      "name": "Eugenia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Anastazja",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Boże Narodzenie",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "12-26": [
+    {
+      "name": "Dionizy",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Szczepan",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-27": [
+    {
+      "name": "Kosma",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Damian",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-28": [
+    {
+      "name": "Cezary",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Teofil",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-29": [
+    {
+      "name": "Dawid",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Tomasz",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-30": [
+    {
+      "name": "Eugeniusz",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Sabina",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ],
+  "12-31": [
+    {
+      "name": "Sylwester",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Sebastian",
+      "source_type": "prenom",
+      "type": "prenom"
+    }
+  ]
+}

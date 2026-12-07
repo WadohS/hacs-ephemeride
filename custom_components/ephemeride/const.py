@@ -2,7 +2,7 @@
 
 DOMAIN = "ephemeride"
 CONF_LANGUAGE = "language"
-SUPPORTED_LANGUAGES = ["fr", "en", "de", "es", "it", "pt"]
+SUPPORTED_LANGUAGES = ["fr", "en", "de", "es", "it", "pt", "pl", "ro"]
 LANGUAGE_OPTIONS = {
     "fr": "Français",
     "en": "English",
@@ -10,6 +10,8 @@ LANGUAGE_OPTIONS = {
     "es": "Español",
     "it": "Italiano",
     "pt": "Português",
+    "pl": "Polski",
+    "ro": "Română",
 }
 SENSOR_SAINTS_NAME = "saints_du_jour"
 SENSOR_SAINT_NAME = "saint_du_jour"
@@ -258,9 +260,29 @@ UNKNOWN_STATE = {
     "es": "Desconocido",
     "it": "Sconosciuto",
     "pt": "Desconhecido",
+    "pl": "Nieznane",
+    "ro": "Necunoscut",
 }
 
 ENTITY_TITLES = {
+    "ro": {
+        "general": "Sfinții și sărbătorile zilei",
+        CATEGORY_SAINT: "Sfântul zilei",
+        CATEGORY_SAINTE: "Sfânta zilei",
+        CATEGORY_FETE: "Sărbătoarea zilei",
+        CATEGORY_DATE_RELIGIEUSE: "Ziua liturgică",
+        CATEGORY_PRENOM: "Onomastica zilei",
+        CATEGORY_AUTRE: "Alte comemorări",
+    },
+    "pl": {
+        "general": "Obchody dnia",
+        CATEGORY_SAINT: "Święty dnia",
+        CATEGORY_SAINTE: "Święta dnia",
+        CATEGORY_FETE: "Święto dnia",
+        CATEGORY_DATE_RELIGIEUSE: "Dzień liturgiczny",
+        CATEGORY_PRENOM: "Imieniny",
+        CATEGORY_AUTRE: "Inne obchody",
+    },
     "fr": {
         "general": "Saints du jour",
         CATEGORY_SAINT: "Saint du jour",
@@ -317,4 +339,4 @@ ENTITY_TITLES = {
     },
 }
 
-INTEGRATION_VERSION = "1.4.7"
+INTEGRATION_VERSION = "1.4.9"

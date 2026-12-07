@@ -1,0 +1,30 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Konfiguracja Éphéméride",
+        "description": "Wybierz język kalendarza imienin i obchodów dnia",
+        "data": {
+          "language": "Język"
+        }
+      }
+    },
+    "error": {
+      "unknown": "Nieznany błąd"
+    },
+    "abort": {
+      "single_instance_allowed": "Dozwolona jest tylko jedna instancja integracji"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcje Éphéméride",
+        "description": "Zmień język kalendarza imienin i obchodów dnia",
+        "data": {
+          "language": "Język"
+        }
+      }
+    }
+  }
+}

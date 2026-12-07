@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SUPPORTED_LANGUAGES = ["fr", "en", "de", "es", "it", "pt"]
+SUPPORTED_LANGUAGES = ["fr", "en", "de", "es", "it", "pt", "pl", "ro"]
 
 
 def main() -> int:

@@ -1,12 +1,46 @@
 """Movable liturgical dates for Ephemeride."""
 from __future__ import annotations
 
+import calendar
 from datetime import date, timedelta
 
-from .const import CATEGORY_DATE_RELIGIEUSE, CATEGORY_FETE
+from .const import CATEGORY_DATE_RELIGIEUSE, CATEGORY_FETE, CATEGORY_PRENOM, CATEGORY_SAINT
 
 
 LITURGICAL_LABELS = {
+    "ro": {
+        "lent_start": ("Începutul Postului Mare", CATEGORY_DATE_RELIGIEUSE),
+        "lent_1": ("Duminica Ortodoxiei", CATEGORY_DATE_RELIGIEUSE),
+        "lazarus_saturday": ("Sâmbăta lui Lazăr", CATEGORY_FETE),
+        "palm_sunday": ("Floriile – Intrarea Domnului în Ierusalim", CATEGORY_FETE),
+        "holy_thursday": ("Joia Mare", CATEGORY_DATE_RELIGIEUSE),
+        "good_friday": ("Vinerea Mare", CATEGORY_DATE_RELIGIEUSE),
+        "holy_saturday": ("Sâmbăta Mare", CATEGORY_DATE_RELIGIEUSE),
+        "easter": ("Învierea Domnului (Paști)", CATEGORY_FETE),
+        "easter_monday": ("A doua zi de Paști", CATEGORY_FETE),
+        "ascension": ("Înălțarea Domnului", CATEGORY_FETE),
+        "pentecost": ("Pogorârea Sfântului Duh (Rusaliile)", CATEGORY_FETE),
+        "pentecost_monday": ("Sfânta Treime", CATEGORY_FETE),
+        "all_saints": ("Duminica Tuturor Sfinților", CATEGORY_FETE),
+    },
+    "pl": {
+        "ash_wednesday": ("Środa Popielcowa", CATEGORY_DATE_RELIGIEUSE),
+        "lent_1": ("I Niedziela Wielkiego Postu", CATEGORY_DATE_RELIGIEUSE),
+        "palm_sunday": ("Niedziela Palmowa", CATEGORY_DATE_RELIGIEUSE),
+        "holy_thursday": ("Wielki Czwartek", CATEGORY_DATE_RELIGIEUSE),
+        "good_friday": ("Wielki Piątek", CATEGORY_DATE_RELIGIEUSE),
+        "holy_saturday": ("Wielka Sobota", CATEGORY_DATE_RELIGIEUSE),
+        "easter": ("Wielkanoc", CATEGORY_FETE),
+        "easter_monday": ("Poniedziałek Wielkanocny", CATEGORY_FETE),
+        "ascension": ("Wniebowstąpienie Pańskie", CATEGORY_FETE),
+        "pentecost": ("Zesłanie Ducha Świętego", CATEGORY_FETE),
+        "pentecost_monday": ("Najświętszej Maryi Panny, Matki Kościoła", CATEGORY_FETE),
+        "trinity": ("Najświętszej Trójcy", CATEGORY_DATE_RELIGIEUSE),
+        "corpus_christi": ("Boże Ciało", CATEGORY_FETE),
+        "sacred_heart": ("Najświętszego Serca Pana Jezusa", CATEGORY_DATE_RELIGIEUSE),
+        "christ_king": ("Jezusa Chrystusa, Króla Wszechświata", CATEGORY_DATE_RELIGIEUSE),
+        "advent_1": ("I Niedziela Adwentu", CATEGORY_DATE_RELIGIEUSE),
+    },
     "fr": {
         "ash_wednesday": ("Mercredi des Cendres", CATEGORY_DATE_RELIGIEUSE),
         "lent_1": ("1er dimanche de Careme", CATEGORY_DATE_RELIGIEUSE),
@@ -137,8 +171,67 @@ def compute_easter_sunday(year: int) -> date:
     return date(year, month, day)
 
 
+ROMANIAN_FLORII_NAMES = (
+    "Florin", "Viorica", "Viorel", "Florentina", "Florica", "Camelia",
+    "Margareta", "Lăcrămioara", "Delia", "Florian",
+)
+ROMANIAN_LEAP_DAY_SAINTS = (
+    "Sfântul Cuvios Ioan Casian Romanul",
+    "Sfântul Cuvios Gherman din Dobrogea",
+)
+
+
+def compute_orthodox_easter_sunday(year: int) -> date:
+    """Return Julian-paschalion Easter as a Gregorian civil date.
+
+    The Julian/Gregorian offset is computed, not fixed at thirteen days.
+    Romanian fixed feasts use the civil calendar independently of this rule.
+    """
+    a = year % 4
+    b = year % 7
+    c = year % 19
+    d = (19 * c + 15) % 30
+    e = (2 * a + 4 * b - d + 34) % 7
+    month = (d + e + 114) // 31
+    day = (d + e + 114) % 31 + 1
+    return date(year, month, day) + timedelta(days=year // 100 - year // 400 - 2)
+
+
+def get_romanian_movable_days(year: int) -> dict[str, list[dict[str, str]]]:
+    """Selected Romanian Orthodox events, not translated Catholic observances."""
+    easter = compute_orthodox_easter_sunday(year)
+    offsets = {
+        "lent_start": -48, "lent_1": -42, "lazarus_saturday": -8,
+        "palm_sunday": -7, "holy_thursday": -3, "good_friday": -2,
+        "holy_saturday": -1, "easter": 0, "easter_monday": 1,
+        "ascension": 39, "pentecost": 49, "pentecost_monday": 50,
+        "all_saints": 56,
+    }
+    result: dict[str, list[dict[str, str]]] = {}
+    for key, offset in offsets.items():
+        event_date = (easter + timedelta(days=offset)).strftime("%m-%d")
+        name, category = LITURGICAL_LABELS["ro"][key]
+        result.setdefault(event_date, []).append({"name": name, "type": category})
+        if key == "palm_sunday":
+            # MAI explicitly associates these names with Florii, not a fixed date.
+            result[event_date].extend(
+                {"name": name, "type": CATEGORY_PRENOM, "source_type": CATEGORY_PRENOM}
+                for name in ROMANIAN_FLORII_NAMES
+            )
+    if not calendar.isleap(year):
+        # Ioan Casian and Gherman are commemorated on Feb 28 in common years.
+        result.setdefault("02-28", []).extend(
+            {"name": name, "type": CATEGORY_SAINT, "source_type": CATEGORY_SAINT}
+            for name in ROMANIAN_LEAP_DAY_SAINTS
+        )
+    return result
+
+
 def get_movable_liturgical_days(year: int, language: str) -> dict[str, list[dict[str, str]]]:
     """Return movable liturgical dates for a given year and language."""
+    if language == "ro":
+        return get_romanian_movable_days(year)
+
     labels = LITURGICAL_LABELS.get(language, LITURGICAL_LABELS["fr"])
     easter = compute_easter_sunday(year)
     christmas = date(year, 12, 25)
@@ -162,6 +255,12 @@ def get_movable_liturgical_days(year: int, language: str) -> dict[str, list[dict
         "christ_king": advent_start - timedelta(days=28),
         "advent_1": advent_start,
     }
+
+    if language == "pl":
+        # Poland celebrates Ascension on the seventh Sunday of Easter.
+        # Apply the Polish calendar without migrating the older locales.
+        events["ascension"] = easter + timedelta(days=42)
+        events["christ_king"] = advent_start - timedelta(days=7)
 
     result: dict[str, list[dict[str, str]]] = {}
     for key, event_date in events.items():

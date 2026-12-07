@@ -8,7 +8,7 @@ Ce dossier contient le composant Home Assistant `ephemeride`.
 
 - expose `sensor.saints_du_jour`
 - expose des capteurs par categorie pour les saints, saintes, fetes, dates religieuses, prenoms et autres
-- prend en charge six jeux de données linguistiques
+- prend en charge huit jeux de données linguistiques, dont le polonais (`pl`) et le roumain (`ro`)
 - permet de changer la langue depuis l'interface
 - recharge automatiquement l'intégration après modification des options
 
@@ -44,4 +44,4 @@ Le coordinator normalise tous les formats avant d'exposer les donnees du capteur
 
 ## Version
 
-Version actuelle du composant : `1.4.7`
+Version actuelle du composant : `1.4.9`

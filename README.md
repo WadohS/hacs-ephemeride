@@ -1,6 +1,6 @@
 # Ephemeride - Home Assistant Integration
 
-[Français](README.fr.md) | English
+[Français](README.fr.md) | English | [Polski](README.pl.md) | [Română](README.ro.md)
 
 [![GitHub Release][releases-shield]][releases]
 [![GitHub Activity][commits-shield]][commits]
@@ -13,7 +13,7 @@ _Home Assistant integration that exposes the visible commemorations of the day w
 
 **Ephemeride** is a HACS custom integration for **name days**, **saint of the day**
 and today's and tomorrow's commemorations in French, English, German, Spanish,
-Italian and Portuguese. It provides local calendar data for Home Assistant
+Italian, Portuguese, Polish and Romanian. It provides local calendar data for Home Assistant
 dashboards and automations, with documented name-day traditions
 (*fête du prénom*, *Namenstage*, *onomástica*, *onomastico*).
 
@@ -62,6 +62,8 @@ Each category sensor displays the matching entries for today, limited to 5 items
 - Spanish (`es`)
 - Italian (`it`)
 - Portuguese (`pt`)
+- Polish (`pl`) — Polski, with a local imieniny calendar
+- Romanian (`ro`) — Română, with Romanian Orthodox commemorations and name days
 
 ## Installation
 
@@ -145,7 +147,7 @@ automation:
 - Offline checks: `python3 scripts/validate_french_name_days.py`
 - Regression tests: `python3 -m unittest discover -s tests -v`
 
-### All six name-day calendars
+### Name-day calendars
 
 - [Consolidated results, conventions and remaining uncertainties (French)](docs/name-days-overview.md)
 - Run all offline validators and regression tests: `python3 scripts/validate_name_days.py`
@@ -181,7 +183,29 @@ automation:
 - Offline checks: `python3 scripts/validate_portuguese_name_days.py`
 - Portugal is the reference; explicit name days are distinguished from documented Marian associations
 
+### Romanian name days
+
+- Select **Română** in the integration options; configuration texts and all seven sensor titles are translated.
+- 366 dates with sourced commemorations and selected explicitly attested name days; not an exhaustive list of Romanian names.
+- Orthodox Easter, Florii (including flower names), Ascension and Pentecost are calculated annually, separately from Catholic observances.
+- [Romanian setup guide](README.ro.md) · [Sources and limitations (French)](docs/romanian-name-days-audit.md)
+
+### Polish imieniny
+
+- [Polish setup guide](README.pl.md) and [calendar provenance and limitations (French)](docs/polish-name-days-audit.md)
+- 366 dates, 720 name/date pairs and 8 selected fixed feasts, using the existing typed JSON format
+- Select **Polski** in the integration options; configuration texts, sensor titles and movable feast labels are translated
+- Offline checks: `python3 scripts/validate_polish_name_days.py`
+- Name-day entries are given names, not an exhaustive daily list of saints; the five-name display limit is unchanged
+
 ## Changelog
+
+### Version 1.4.9
+- Add Polish (`pl`) calendar data, UI translations and localized sensor titles.
+- Apply Polish Ascension and Christ the King dates without changing existing language calendars.
+- Add Romanian (`ro`) calendar data, UI translations and localized sensor titles.
+- Calculate Romanian Orthodox movable feasts, Florii name days and common-year transfers for leap-day saints.
+- Document sources and limitations; validate all eight calendars with 116 passing regression tests.
 
 ### Version 1.4.8
 - Add 235 documented name/date associations: English (79), German (69), Italian (40), Spanish (33) and Portuguese (14).

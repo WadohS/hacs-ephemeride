@@ -31,7 +31,7 @@ Ou manuellement : allez dans "Configuration" -> "Intégrations", cliquez sur "+"
 ## Configuration via l'interface utilisateur
 
 La configuration se fait entièrement via l'interface graphique :
-- Sélectionnez votre langue parmi 6 langues disponibles
+- Sélectionnez votre langue parmi 8 langues disponibles
 - Changez la langue à tout moment via les options de l'intégration
 - Les données locales de chaque pays sont respectées
 - Les catégories sont séparées pour faciliter les cartes et automatisations
@@ -44,6 +44,8 @@ La configuration se fait entièrement via l'interface graphique :
 - 🇪🇸 Español
 - 🇮🇹 Italiano
 - 🇵🇹 Português
+- 🇵🇱 Polski — imieniny
+- 🇷🇴 Română — calendrier orthodoxe roumain et onomastique
 
 ## Les contributions sont les bienvenues !
 

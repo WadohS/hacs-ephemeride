@@ -1,0 +1,3114 @@
+{
+  "01-01": [
+    {
+      "name": "Vasile",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Vasilica",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Vasilică",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Sile",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Sică",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Silică",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Vasi",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Vasilache",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Vasilca",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Sica",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Vasila",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Sfântul Ierarh Vasile cel Mare, Arhiepiscopul Cezareei Capadociei",
+      "source_type": "saint",
+      "type": "saint"
+    },
+    {
+      "name": "Tăierea împrejur cea după trup a Domnului",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "01-02": [
+    {
+      "name": "Sfântul Cuvios Serafim de Sarov",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "01-03": [
+    {
+      "name": "Sfânta Cuvioasă Genoveva, ocrotitoarea Parisului",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "01-04": [
+    {
+      "name": "Sfântul Mucenic Zosima",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "01-05": [
+    {
+      "name": "Sfânta Cuvioasă Sinclitichia",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "01-06": [
+    {
+      "name": "Botezul Domnului (Boboteaza – Dumnezeiasca Arătare)",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "01-07": [
+    {
+      "name": "Ioan",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ioana",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ion",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ionuț",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ionela",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ionel",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ionica",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Nela",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Nelu",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Soborul Sfântului Proroc Ioan Botezătorul și Înaintemergătorul Domnului",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "01-08": [
+    {
+      "name": "Sfânta Cuvioasă Domnica",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "01-09": [
+    {
+      "name": "Sfântul Ierarh Petru al Sevastiei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "01-10": [
+    {
+      "name": "Sfântul Cuvios Antipa de la Calapodești",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "01-11": [
+    {
+      "name": "Sfântul Cuvios Teodosie cel Mare, începătorul vieții călugărești de obște din Palestina",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "01-12": [
+    {
+      "name": "Sfânta Muceniță Tatiana, diaconița",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "01-13": [
+    {
+      "name": "Sfântul Mucenic Ermil",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "01-14": [
+    {
+      "name": "Sfânta Nina, cea întocmai cu Apostolii și luminătoarea Georgiei",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "01-15": [
+    {
+      "name": "Sfântul Cuvios Ioan Colibașul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "01-16": [
+    {
+      "name": "Sfântul Mucenic Elasip",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "01-17": [
+    {
+      "name": "Sfântul Cuvios Antonie cel Mare",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "01-18": [
+    {
+      "name": "Sfântul Ierarh Atanasie, Arhiepiscopul Alexandriei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "01-19": [
+    {
+      "name": "Sfântul Cuvios Macarie Egipteanul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "01-20": [
+    {
+      "name": "Sfântul Cuvios Eftimie cel Mare",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "01-21": [
+    {
+      "name": "Sfântul Cuvios Maxim Mărturisitorul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "01-22": [
+    {
+      "name": "Sfântul Cuvios Visarion Agathonitul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "01-23": [
+    {
+      "name": "Sfântul Cuvios Dionisie din Olimp",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "01-24": [
+    {
+      "name": "Sfânta Cuvioasă Xenia din Sankt Petersburg",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "01-25": [
+    {
+      "name": "Sfântul Ierarh Grigorie Teologul, Arhiepiscopul Constantinopolului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "01-26": [
+    {
+      "name": "Sfântul Ierarh Iosif cel Milostiv, Mitropolitul Moldovei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "01-27": [
+    {
+      "name": "Sfânta Marciana, împărăteasa",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "01-28": [
+    {
+      "name": "Sfântul Cuvios Isaac Sirul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "01-29": [
+    {
+      "name": "Sfântul Mucenic Iulian",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "01-30": [
+    {
+      "name": "Sfântul Sfințit Mucenic Ipolit, Episcopul Romei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "01-31": [
+    {
+      "name": "Sfântul Doctor fără de arginți, făcătorul de minuni, Chir",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-01": [
+    {
+      "name": "Sfânta Bridgit, ocrotitoarea Irlandei",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "02-02": [
+    {
+      "name": "Sfântul Mucenic Agatodor",
+      "source_type": "saint",
+      "type": "saint"
+    },
+    {
+      "name": "Întâmpinarea Domnului",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "02-03": [
+    {
+      "name": "Sfântul și Dreptul Simeon, primitorul de Dumnezeu",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-04": [
+    {
+      "name": "Sfântul Cuvios Isidor Pelusiotul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-05": [
+    {
+      "name": "Sfânta Muceniță Teodula",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "02-06": [
+    {
+      "name": "Sfântul Ierarh Fotie, patriarhul Constantinopolului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-07": [
+    {
+      "name": "Sfântul Ierarh Partenie, Episcopul Lampsacului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-08": [
+    {
+      "name": "Sfântul Mare Mucenic Teodor Stratilat",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-09": [
+    {
+      "name": "Sfântul Petru Damaschinul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-10": [
+    {
+      "name": "Sfântul Sfințit Mucenic Haralambie",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-11": [
+    {
+      "name": "Sfânta Teodora, împărăteasa",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "02-12": [
+    {
+      "name": "Sfântul Ierarh Alexie, Mitropolitul Moscovei și al Întregii Rusii",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-13": [
+    {
+      "name": "Sfântul Simeon Izvorâtorul de Mir",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-14": [
+    {
+      "name": "Sfântul Filimon, Episcopul Gazei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-15": [
+    {
+      "name": "Sfântul Ierarh Sigfrid, Luminătorul Suediei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-16": [
+    {
+      "name": "Sfântul Ierarh Flavian, Arhiepiscopul Constantinopolului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-17": [
+    {
+      "name": "Sfântul Mare Mucenic Teodor Tiron",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-18": [
+    {
+      "name": "Sfântul Ierarh Leon, Episcopul Romei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-19": [
+    {
+      "name": "Sfântul Cuvios Mărturisitor Macarie",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-20": [
+    {
+      "name": "Sfântul Ierarh Leon, Episcopul Cataniei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-21": [
+    {
+      "name": "Sfântul Mucenic Mavrichie",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-22": [
+    {
+      "name": "Sfântul Cuvios Limneu",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-23": [
+    {
+      "name": "Sfântul Sfințit Mucenic Policarp, Episcopul Smirnei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-24": [
+    {
+      "name": "Sfântul Cuvios Petroniu de la Prodromu",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-25": [
+    {
+      "name": "Sfântul Ierarh Tarasie, Patriarhul Constantinopolului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-26": [
+    {
+      "name": "Sfântul Ierarh Porfirie, Episcopul Gazei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-27": [
+    {
+      "name": "Sfântul Cuvios Efrem Katunakiotul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-28": [
+    {
+      "name": "Sfântul Cuvios Vasile Mărturisitorul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "02-29": [
+    {
+      "name": "Sfântul Cuvios Ioan Casian Romanul",
+      "source_type": "saint",
+      "type": "saint"
+    },
+    {
+      "name": "Sfântul Cuvios Gherman din Dobrogea",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-01": [
+    {
+      "name": "Sfânta Cuvioasă Muceniță Evdochia",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "03-02": [
+    {
+      "name": "Sfântul Nicolae Planas, ocrotitorul celor căsătoriți",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-03": [
+    {
+      "name": "Sfânta Cuvioasă Camelia din Ecoulives",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "03-04": [
+    {
+      "name": "Sfântul Cuvios Gherasim de la Iordan",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-05": [
+    {
+      "name": "Sfântul Mucenic Conon Grădinarul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-06": [
+    {
+      "name": "Sfântul Mucenic Eufrosin",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-07": [
+    {
+      "name": "Sfântul Sfințit Mucenic Efrem, Episcopul Tomisului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-08": [
+    {
+      "name": "Sfântul Preot Mucenic Liviu-Galaction de la Cluj",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-09": [
+    {
+      "name": "Sfântul Mucenic Urpasian",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-10": [
+    {
+      "name": "Sfântul Mucenic Codrat",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-11": [
+    {
+      "name": "Sfântul Ierarh Sofronie, Patriarhul Ierusalimului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-12": [
+    {
+      "name": "Sfântul Ierarh Grigorie Dialogul, Episcopul Romei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-13": [
+    {
+      "name": "Sfânta Cuvioasă Ipomoni",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "03-14": [
+    {
+      "name": "Sfântul Cuvios Benedict de Nursia",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-15": [
+    {
+      "name": "Sfântul Mucenic Timolau",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-16": [
+    {
+      "name": "Sfântul Cuvios Hristodul din Patmos",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-17": [
+    {
+      "name": "Sfântul Cuvios Alexie, omul lui Dumnezeu",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-18": [
+    {
+      "name": "Sfântul Ierarh Chiril, Arhiepiscopul Ierusalimului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-19": [
+    {
+      "name": "Sfântul Mucenic Hrisant",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-20": [
+    {
+      "name": "Sfântul Ierarh Cuthbert",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-21": [
+    {
+      "name": "Sfântul Ierarh Iacob Mărturisitorul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-22": [
+    {
+      "name": "Sfântul Sfințit Mucenic Vasile, preotul din Ancira",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-23": [
+    {
+      "name": "Sfântul Cuvios Nou Mucenic Luca din Mitilini",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-24": [
+    {
+      "name": "Sfântul Cuvios Zaharia Postitorul de la Lavra Peșterilor",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-25": [
+    {
+      "name": "Buna Vestire",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "03-26": [
+    {
+      "name": "Sfântul Mucenic Montanus, preotul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-27": [
+    {
+      "name": "Sfânta Muceniță Lidia",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "03-28": [
+    {
+      "name": "Sfântul Cuvios Ștefan, făcătorul de minuni",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-29": [
+    {
+      "name": "Sfântul Ierarh Diadoh, Episcopul Foticeii",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-30": [
+    {
+      "name": "Sfântul Cuvios Ioan Scărarul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "03-31": [
+    {
+      "name": "Sfântul Ierarh Iona, Mitropolitul Moscovei și al Întregii Rusii",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-01": [
+    {
+      "name": "Sfânta Cuvioasă Maria Egipteanca",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "04-02": [
+    {
+      "name": "Sfântul Mucenic Edesie",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-03": [
+    {
+      "name": "Sfântul Cuvios Nichita Mărturisitorul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-04": [
+    {
+      "name": "Sfântul Ierarh Teona, Arhiepiscopul Tesalonicului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-05": [
+    {
+      "name": "Sfânta Cuvioasă Teodora din Tesalonic",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "04-06": [
+    {
+      "name": "Sfântul Sfințit Mucenic Irineu, Episcop de Sirmium",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-07": [
+    {
+      "name": "Sfântul Ierarh Tihon, Patriarhul Moscovei și al Întregii Rusii",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-08": [
+    {
+      "name": "Sfântul Ierarh Celestin, episcopul Romei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-09": [
+    {
+      "name": "Sfântul Mucenic Eupsihie din Cezareea Capadociei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-10": [
+    {
+      "name": "Sfântul Grigorie al V-lea, Patriarhul Constantinopolului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-11": [
+    {
+      "name": "Sfântul Sfințit Mucenic Antipa, Episcopul Pergamului Asiei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-12": [
+    {
+      "name": "Sfânta Cuvioasă Antuza",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "04-13": [
+    {
+      "name": "Sfântul Sfințit Mucenic Artemon preotul, din Laodiceea",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-14": [
+    {
+      "name": "Sfântul Ierarh Pahomie de la Gledin, Episcopul Romanului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-15": [
+    {
+      "name": "Sfântul Apostol Trofim",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-16": [
+    {
+      "name": "Sfântul Amfilohie Makris din Patmos",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-17": [
+    {
+      "name": "Sfântul Ierarh Acachie, Episcopul Melitinei Armeniei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-18": [
+    {
+      "name": "Sfântul Mucenic Ioan din Ianina",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-19": [
+    {
+      "name": "Sfântul Sfințit Mucenic Pafnutie",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-20": [
+    {
+      "name": "Sfântul Ierarh Teotim, Episcopul Tomisului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-21": [
+    {
+      "name": "Sfânta Muceniță Alexandra, Împărăteasa",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "04-22": [
+    {
+      "name": "Sfântul Ierarh Teodor Sicheotul, Episcopul Anastasiopolei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-23": [
+    {
+      "name": "Sfântul Mare Mucenic Gheorghe, Purtătorul de biruință",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-24": [
+    {
+      "name": "Sfântul Mucenic Valentin din Durostorum",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-25": [
+    {
+      "name": "Sfântul Cuvios Vasile de la Poiana Mărului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-26": [
+    {
+      "name": "Sfânta Cuvioasă Glafira",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "04-27": [
+    {
+      "name": "Sfântul Apostol Marcu",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-28": [
+    {
+      "name": "Sfântul Apostol Sosipatru",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-29": [
+    {
+      "name": "Sfântul Ierarh Vasile de Ostrog",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "04-30": [
+    {
+      "name": "Sfântul Apostol Iacob, fratele Sfântului Apostol Ioan Evanghelistul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "05-01": [
+    {
+      "name": "Sfântul Nou Mucenic Ignatie",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "05-02": [
+    {
+      "name": "Sfânta Matrona din Moscova",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "05-03": [
+    {
+      "name": "Sfânta Muceniță Mavra",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "05-04": [
+    {
+      "name": "Sfânta Cuvioasă Mavra de pe Ceahlău",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "05-05": [
+    {
+      "name": "Sfânta Cuvioasă Matrona de la Hurezi",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "05-06": [
+    {
+      "name": "Sfântul și Dreptul Iov, mult răbdătorul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "05-07": [
+    {
+      "name": "Sfântul Preot Mărturisitor Alexie Toth",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "05-08": [
+    {
+      "name": "Sfântul Apostol și Evanghelist Ioan",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "05-09": [
+    {
+      "name": "Sfântul Shio din Mgvime, Georgia",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "05-10": [
+    {
+      "name": "Sfântul Cuvios Calistrat de la Timișeni și Vasiova",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "05-11": [
+    {
+      "name": "Sfântul Cuvios Dionisie Vatopedinul de la Colciu",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "05-12": [
+    {
+      "name": "Sfântul Mucenic Ioan Valahul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "05-13": [
+    {
+      "name": "Sfântul Cuvios Eftimie Ivirul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "05-14": [
+    {
+      "name": "Sfântul Mucenic Isidor din Chios",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "05-15": [
+    {
+      "name": "Sfântul Ierarh Iacob Putneanul, Mitropolitul Moldovei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "05-16": [
+    {
+      "name": "Sfântul Mucenic Petru din Vlaherne",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "05-17": [
+    {
+      "name": "Sfântul Apostol Andronic și soția sa, Iunia",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "05-18": [
+    {
+      "name": "Sfânta Hristina și cele 7 sfinte fecioare împreună cu ea",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "05-19": [
+    {
+      "name": "Sfânta Nina, cea întocmai cu Apostolii și luminătoarea Georgiei",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "05-20": [
+    {
+      "name": "Sfânta Lidia din Filipi",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "05-21": [
+    {
+      "name": "Constantin",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Elena",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Cosmin",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ileana",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Costel",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ilinca",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Costică",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Costin",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Constantina",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Constanța",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Costina",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Costinel",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Lenuța",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Sfinții Împărați și întocmai cu Apostolii Constantin și mama sa, Elena",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "05-22": [
+    {
+      "name": "Sfântul Mucenic Marcel",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "05-23": [
+    {
+      "name": "Sfântul Ierarh Mihail Mărturisitorul, Episcopul Sinadei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "05-24": [
+    {
+      "name": "Sfânta Mărturisitoare Blandina de la Iași",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "05-25": [
+    {
+      "name": "Sfântul Mucenic Celestin",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "05-26": [
+    {
+      "name": "Sfântul Apostol Tadeu",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "05-27": [
+    {
+      "name": "Sfântul Mucenic Iuliu Veteranul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "05-28": [
+    {
+      "name": "Sfântul Ierarh Nichita Mărturisitorul, Episcopul Calcedonului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "05-29": [
+    {
+      "name": "Sfânta Muceniță Teodosia, fecioara",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "05-30": [
+    {
+      "name": "Sfântul Cuvios Isaachie Mărturisitorul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "05-31": [
+    {
+      "name": "Sfântul Mucenic Eusebiu",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "06-01": [
+    {
+      "name": "Sfântul Iustin Martirul și Filosoful",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "06-02": [
+    {
+      "name": "Sfântul Mare Mucenic Ioan cel Nou de la Suceava",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "06-03": [
+    {
+      "name": "Sfântul Mucenic Luchilian și cei împreună cu el patru tineri: Ipatie, Paul, Dionisie și Claudie",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "06-04": [
+    {
+      "name": "Sfânta Cuvioasă Sofia",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "06-05": [
+    {
+      "name": "Sfânta Cuvioasă Elisabeta de la Pasărea",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "06-06": [
+    {
+      "name": "Sfântul Cuvios Visarion",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "06-07": [
+    {
+      "name": "Sfântul Cuvios Antim, preotul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "06-08": [
+    {
+      "name": "Sfânta Muceniță Caliopia",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "06-09": [
+    {
+      "name": "Sfântul Ierarh Chiril, Arhiepiscopul Alexandriei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "06-10": [
+    {
+      "name": "Sfânta Muceniță Antonina",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "06-11": [
+    {
+      "name": "Sfântul Ierarh Luca, Arhiepiscopul Crimeei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "06-12": [
+    {
+      "name": "Sfântul Cuvios Onufrie cel Mare",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "06-13": [
+    {
+      "name": "Sfântul Ierarh Trifilie, Episcopul Levcosiei din Cipru",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "06-14": [
+    {
+      "name": "Sfântul Proroc Elisei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "06-15": [
+    {
+      "name": "Sfântul Mucenic Isihie",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "06-16": [
+    {
+      "name": "Sfântul Ierarh Martir Neofit Cretanul, Mitropolitul Țării Românești",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "06-17": [
+    {
+      "name": "Sfântul Mucenic Salva din Akhaltsikhe, Georgia",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "06-18": [
+    {
+      "name": "Sfânta Muceniță Alina",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "06-19": [
+    {
+      "name": "Sfântul Cuvios Paisie cel Mare",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "06-20": [
+    {
+      "name": "Sfântul Calist Angelicoudes",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "06-21": [
+    {
+      "name": "Sfântul Mucenic Iulian din Tars",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "06-22": [
+    {
+      "name": "Sfântul Ierarh Grigorie Dascălul, Mitropolitul Țării Românești",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "06-23": [
+    {
+      "name": "Sfântul Mucenic Aristocleu, preotul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "06-24": [
+    {
+      "name": "Sfântul Ierarh Niceta de Remesiana",
+      "source_type": "saint",
+      "type": "saint"
+    },
+    {
+      "name": "Nașterea Sfântului Ioan Botezătorul (Sânzienele – Drăgaica)",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "06-25": [
+    {
+      "name": "Sfânta Mare Muceniță Fevronia",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "06-26": [
+    {
+      "name": "Sfântul Cuvios David din Tesalonic",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "06-27": [
+    {
+      "name": "Sfântul Cuvios Samson, primitorul de străini",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "06-28": [
+    {
+      "name": "Sfântul Mucenic Papias",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "06-29": [
+    {
+      "name": "Petru",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Petre",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Pavel",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Paul",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Paula",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Petronela",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Petrică",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Petrișor",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Petruța",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Paulina",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Petruț",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Petrus",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Paulica",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Petrița",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Sfinții Apostoli Petru și Pavel",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "06-30": [
+    {
+      "name": "Sfântul Ierarh Ghelasie de la Râmeț",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "07-01": [
+    {
+      "name": "Sfântul Ierarh Leontie de la Rădăuți",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "07-02": [
+    {
+      "name": "Sfântul Voievod Ștefan cel Mare",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "07-03": [
+    {
+      "name": "Sfântul Ierarh Anatolie, Patriarhul Constantinopolului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "07-04": [
+    {
+      "name": "Sfânta Olimpiada din Fărcașa",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "07-05": [
+    {
+      "name": "Sfântul Cuvios Atanasie Athonitul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "07-06": [
+    {
+      "name": "Sfântul Cuvios Dometie cel Milostiv de la Râmeț",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "07-07": [
+    {
+      "name": "Sfânta Mare Muceniță Chiriachi",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "07-08": [
+    {
+      "name": "Sfântul Mare Mucenic Procopie",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "07-09": [
+    {
+      "name": "Sfântul Cuvios Coprie Egipteanul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "07-10": [
+    {
+      "name": "Sfântul Cuvios Sava Vatopedinul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "07-11": [
+    {
+      "name": "Sfântul Cuvios Sofronie de la Essex",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "07-12": [
+    {
+      "name": "Sfântul Cuvios Paisie Aghioritul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "07-13": [
+    {
+      "name": "Sfântul Cuvios Nifon de la Prodromu",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "07-14": [
+    {
+      "name": "Sfântul Cuvios Nicodim Aghioritul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "07-15": [
+    {
+      "name": "Sfântul Vladimir, Luminătorul Rusiei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "07-16": [
+    {
+      "name": "Sfânta Muceniță Iulia",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "07-17": [
+    {
+      "name": "Sfânta Mare Muceniță Marina",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "07-18": [
+    {
+      "name": "Sfântul Mucenic Emilian de la Durostor",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "07-19": [
+    {
+      "name": "Sfânta Cuvioasă Macrina, sora Sfântului Vasile cel Mare",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "07-20": [
+    {
+      "name": "Sfântul Slăvitul Proroc Ilie Tesviteanul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "07-21": [
+    {
+      "name": "Sfântul Cuvios Ioan Pustnicul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "07-22": [
+    {
+      "name": "Sfântul Preot Mărturisitor Ilie Lăcătușu",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "07-23": [
+    {
+      "name": "Sfânta Muceniță Valeria",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "07-24": [
+    {
+      "name": "Sfânta Mare Muceniță Hristina",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "07-25": [
+    {
+      "name": "Sfânta Cuvioasă Eupraxia",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "07-26": [
+    {
+      "name": "Sfântul Cuvios Ioanichie cel Nou de la Muscel (Argeș)",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "07-27": [
+    {
+      "name": "Sfântul Mare Mucenic și Tămăduitor Pantelimon",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "07-28": [
+    {
+      "name": "Sfânta Cuvioasă Irina Hrisovalantou, care a primit mere din Rai",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "07-29": [
+    {
+      "name": "Sfântul Mucenic Calinic",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "07-30": [
+    {
+      "name": "Sfântul Mucenic Valentin, Episcopul Umbriei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "07-31": [
+    {
+      "name": "Sfântul și Dreptul Iosif din Arimateea",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-01": [
+    {
+      "name": "Sfânta Muceniță Elesa (Eliza) din Kythira",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "08-02": [
+    {
+      "name": "Dreptul Gamaliel",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-03": [
+    {
+      "name": "Sfântul Cuvios Mărturisitor Iraclie din Basarabia",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-04": [
+    {
+      "name": "Sfântul Mucenic Tatuil",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-05": [
+    {
+      "name": "Sfântul Cuvios Ioan Iacob de la Neamț",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-06": [
+    {
+      "name": "Schimbarea la Față a Domnului",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "08-07": [
+    {
+      "name": "Sfântul Cuvios Pafnutie – Pârvu Zugravul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-08": [
+    {
+      "name": "Sfântul Preot Mucenic Alexandru din Basarabia",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-09": [
+    {
+      "name": "Sfântul Apostol Matia",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-10": [
+    {
+      "name": "Sfântul Mucenic Ipolit",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-11": [
+    {
+      "name": "Sfântul Ierarh Nifon, Patriarhul Constantinopolului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-12": [
+    {
+      "name": "Sfântul Mucenic Fotie",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-13": [
+    {
+      "name": "Sfântul Ierarh Tihon din Zadonsk",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-14": [
+    {
+      "name": "Sfântul Proroc Miheia",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-15": [
+    {
+      "name": "Maria",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Marian",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Mariana",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Marin",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Marioara",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Mioara",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Marilena",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Marina",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Măriuca",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Mariela",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Marinică",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Marinache",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Adormirea Maicii Domnului",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "08-16": [
+    {
+      "name": "Sfânta Doamnă Maria Brâncoveanu",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "08-17": [
+    {
+      "name": "Sfântul Gheorghe Pelerinul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-18": [
+    {
+      "name": "Sfântul Cuvios Ioan de la Rila",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-19": [
+    {
+      "name": "Sfântul Mucenic Andrei Stratilat",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-20": [
+    {
+      "name": "Sfântul Proroc Samuel",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-21": [
+    {
+      "name": "Sfântul Mucenic Donat diaconul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-22": [
+    {
+      "name": "Sfântul Mucenic Teoprepie",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-23": [
+    {
+      "name": "Sfântul Mucenic Lup din Nove",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-24": [
+    {
+      "name": "Sfântul Sfințit Mucenic Cosma Etolul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-25": [
+    {
+      "name": "Sfântul Apostol Tit",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-26": [
+    {
+      "name": "Sfântul Mucenic Adrian",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-27": [
+    {
+      "name": "Sfântul Mucenic Fanurie",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-28": [
+    {
+      "name": "Sfântul Cuvios Iosif Isihastul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-29": [
+    {
+      "name": "Sfânta Muceniță Sabina din Roma",
+      "source_type": "sainte",
+      "type": "sainte"
+    },
+    {
+      "name": "Tăierea Capului Sfântului Proroc Ioan Botezătorul",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "08-30": [
+    {
+      "name": "Sfântul Ierarh Ioan de la Râșca și Secu, Episcopul Romanului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "08-31": [
+    {
+      "name": "Sfântul Cuvios Macarie Protopsaltul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-01": [
+    {
+      "name": "Sfântul Cuvios Dionisie Exiguul (cel Smerit)",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-02": [
+    {
+      "name": "Sfântul Ierarh Ioan Postitorul, Patriarhul Constantinopolului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-03": [
+    {
+      "name": "Sfântul Cuvios Neofit de la Mănăstirea Stânișoara",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-04": [
+    {
+      "name": "Sfântul Proroc Moise",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-05": [
+    {
+      "name": "Sfântul Proroc Zaharia, tatăl Sfântului Ioan Botezătorul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-06": [
+    {
+      "name": "Sfântul Mucenic Eudoxie",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-07": [
+    {
+      "name": "Sfântul Cuvios Simeon de la Pângărați",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-08": [
+    {
+      "name": "Nașterea Maicii Domnului",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "09-09": [
+    {
+      "name": "Sfântul Cuvios Onufrie de la Vorona",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-10": [
+    {
+      "name": "Sfânta Împărăteasă Pulheria",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "09-11": [
+    {
+      "name": "Sfânta Teodora din Vasta",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "09-12": [
+    {
+      "name": "Sfântul Mucenic Avtonom",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-13": [
+    {
+      "name": "Sfântul Cuvios Ioan de la Prislop",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-14": [
+    {
+      "name": "Sfântul Nou-Mucenic Macarie, ucenicul Patriarhului Nifon",
+      "source_type": "saint",
+      "type": "saint"
+    },
+    {
+      "name": "Înălțarea Sfintei Cruci",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "09-15": [
+    {
+      "name": "Sfântul Ierarh Iosif cel Nou de la Partoș, Mitropolitul Banatului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-16": [
+    {
+      "name": "Sfântul Cuvios Mărturisitor Sofian de la Antim",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-17": [
+    {
+      "name": "Sfântul Ierarh Dionisie, Episcopul Cetății Albe-Ismail",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-18": [
+    {
+      "name": "Sfântul Preot Mucenic Ilarion Felea",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-19": [
+    {
+      "name": "Sfântul Mucenic Savatie",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-20": [
+    {
+      "name": "Sfântul Mare Mucenic Eustatie și soția sa Teopista, cu cei doi fii: Agapie și Teopist",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-21": [
+    {
+      "name": "Sfântul Proroc Iona",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-22": [
+    {
+      "name": "Sfântul Sfințit Mucenic Teodosie de la Mănăstirea Brazi, Mitropolitul Moldovei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-23": [
+    {
+      "name": "Sfânta Cuvioasă Polixenia",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "09-24": [
+    {
+      "name": "Sfântul Cuvios Siluan Athonitul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-25": [
+    {
+      "name": "Sfântul Cuvios Serghie de la Radonej",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-26": [
+    {
+      "name": "Sfântul Voievod Neagoe Basarab",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-27": [
+    {
+      "name": "Sfântul Ierarh Martir Antim Ivireanul, Mitropolitul Țării Românești",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-28": [
+    {
+      "name": "Sfântul Cuvios Hariton Mărturisitorul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-29": [
+    {
+      "name": "Sfântul Mucenic Trifon",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "09-30": [
+    {
+      "name": "Sfântul Ierarh Grigorie Luminătorul, Arhiepiscopul Armeniei celei Mari",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-01": [
+    {
+      "name": "Sfântul Cuvios Chiriac de la Bisericani",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-02": [
+    {
+      "name": "Sfântul Sfințit Mucenic Ciprian",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-03": [
+    {
+      "name": "Sfântul Sfințit Mucenic Dionisie Areopagitul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-04": [
+    {
+      "name": "Sfântul Preot Mărturisitor Dumitru Stăniloae",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-05": [
+    {
+      "name": "Sfântul Cuvios Misail de la Mănăstirea Turnu",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-06": [
+    {
+      "name": "Sfântul Apostol Toma",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-07": [
+    {
+      "name": "Sfântul Mare Mucenic Serghie",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-08": [
+    {
+      "name": "Sfânta Cuvioasă Taisia",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "10-09": [
+    {
+      "name": "Sfântul Apostol Iacob al lui Alfeu",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-10": [
+    {
+      "name": "Sfântul Ambrozie de la Optina",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-11": [
+    {
+      "name": "Sfântul Lev de la Optina",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-12": [
+    {
+      "name": "Sfântul Mucenic Tarah",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-13": [
+    {
+      "name": "Sfântul Mucenic Carp",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-14": [
+    {
+      "name": "Sfânta Cuvioasă Parascheva de la Iași",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "10-15": [
+    {
+      "name": "Sfânta Magdalena de la Mălainița",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "10-16": [
+    {
+      "name": "Sfântul Mucenic Longhin Sutașul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-17": [
+    {
+      "name": "Sfântul Cuvios Mucenic Andrei din Creta",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-18": [
+    {
+      "name": "Sfântul Apostol și Evanghelist Luca",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-19": [
+    {
+      "name": "Sfântul Proroc Ioil",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-20": [
+    {
+      "name": "Sfântul Mare Mucenic Artemie",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-21": [
+    {
+      "name": "Sfântul Cuvios Mărturisitor Visarion",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-22": [
+    {
+      "name": "Sfântul Ierarh Averchie, Episcopul Ierapolei, cel întocmai cu Apostolii",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-23": [
+    {
+      "name": "Sfântul Preot Mucenic Constantin Sârbu",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-24": [
+    {
+      "name": "Sfântul Mare Mucenic Areta",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-25": [
+    {
+      "name": "Sfântul Mucenic Marcian",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-26": [
+    {
+      "name": "Sfântul Mare Mucenic Dimitrie, Izvorâtorul de mir",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-27": [
+    {
+      "name": "Sfântul Cuvios Dimitrie cel Nou, Ocrotitorul Bucureștilor",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-28": [
+    {
+      "name": "Sfânta Cuvioasă Teofana Basarab",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "10-29": [
+    {
+      "name": "Sfânta Cuvioasă Muceniță Anastasia Romana",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "10-30": [
+    {
+      "name": "Sfântul Sfințit Mucenic Zenovie, Episcopul Ciliciei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "10-31": [
+    {
+      "name": "Sfântul Apostol Aristobul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-01": [
+    {
+      "name": "Sfântul Cuvios David din Evia",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-02": [
+    {
+      "name": "Sfântul Cuvios Mărturisitor Gavriil Georgianul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-03": [
+    {
+      "name": "Sfântul Mucenic Aitala, diaconul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-04": [
+    {
+      "name": "Sfântul Cuvios Gheorghe, Mărturisitorul din Drama",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-05": [
+    {
+      "name": "Sfântul Mucenic Galaction",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-06": [
+    {
+      "name": "Sfântul Ierarh Pavel Mărturisitorul, Patriarhul Constantinopolului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-07": [
+    {
+      "name": "Sfântul Cuvios Lazăr din Muntele Galision",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-08": [
+    {
+      "name": "Mihail",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Mihaela",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Gavriil",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Gabriela",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Soborul Sfinților Arhangheli Mihail și Gavriil și al tuturor cereștilor puteri",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "11-09": [
+    {
+      "name": "Sfântul Ierarh Nectarie Taumaturgul de la Eghina",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-10": [
+    {
+      "name": "Sfântul Cuvios Mucenic Visarion de la Lainici",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-11": [
+    {
+      "name": "Sfântul Mare Mucenic Mina",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-12": [
+    {
+      "name": "Sfântul Ierarh Ioan cel Milostiv, Patriarhul Alexandriei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-13": [
+    {
+      "name": "Sfântul Ierarh Ioan Gură de Aur, Arhiepiscopul Constantinopolului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-14": [
+    {
+      "name": "Sfântul Ierarh Grigorie Palama, Arhiepiscopul Tesalonicului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-15": [
+    {
+      "name": "Sfântul Cuvios Paisie de la Neamț",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-16": [
+    {
+      "name": "Sfântul Apostol și Evanghelist Matei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-17": [
+    {
+      "name": "Sfântul Ierarh Grigorie Taumaturgul, Episcopul Neocezareei Pontului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-18": [
+    {
+      "name": "Sfântul Cuvios Nectarie Protopsaltul de la Prodromu",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-19": [
+    {
+      "name": "Sfântul Ierarh Filaret, Mitropolitul Moscovei și Kolomnei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-20": [
+    {
+      "name": "Sfântul Cuvios Grigorie Decapolitul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-21": [
+    {
+      "name": "Intrarea în biserică a Maicii Domnului",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "11-22": [
+    {
+      "name": "Sfânta Muceniță Cecilia",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "11-23": [
+    {
+      "name": "Sfântul Cuvios Antonie de la Iezerul Vâlcii",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-24": [
+    {
+      "name": "Sfântul Sfințit Mucenic Clement, Episcopul Romei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-25": [
+    {
+      "name": "Sfânta Mare Muceniță Ecaterina",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "11-26": [
+    {
+      "name": "Sfântul Cuvios Stelian Paflagonul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-27": [
+    {
+      "name": "Sfântul Mare Mucenic Iacob Persul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-28": [
+    {
+      "name": "Sfântul Cuvios Mărturisitor Arsenie de la Prislop",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-29": [
+    {
+      "name": "Sfântul Sfințit Mucenic Filumen de la Fântâna lui Iacov",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "11-30": [
+    {
+      "name": "Andrei",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Andreea",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Andra",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Andrea",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Andreia",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Andruța",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Andrușa",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Andrușca",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Andras",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Endre",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Andreeas",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Andrias",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Andreas",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Andreiu",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Andries",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Sfântul Apostol Andrei, cel Întâi Chemat, Ocrotitorul României",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "12-01": [
+    {
+      "name": "Sfânta Anastasia, mama Sfântului Ierarh Andrei Șaguna",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "12-02": [
+    {
+      "name": "Sfântul Cuvios Cleopa de la Sihăstria",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "12-03": [
+    {
+      "name": "Sfântul Cuvios Gheorghe de la Cernica",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "12-04": [
+    {
+      "name": "Sfânta Mare Muceniță Varvara",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "12-05": [
+    {
+      "name": "Sfântul Cuvios Sava cel Sfințit",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "12-06": [
+    {
+      "name": "Nicolae",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Nicoleta",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Niculai",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Neculai",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Nicușor",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Niculae",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Nicu",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Nicolaie",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Niculina",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Nicolina",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Niculița",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Necolița",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Neculina",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Necolina",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Sfântul Ierarh Nicolae, Arhiepiscopul Mirelor Lichiei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "12-07": [
+    {
+      "name": "Sfânta Muceniță Filofteia de la Curtea de Argeș",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "12-08": [
+    {
+      "name": "Sfântul Cuvios Patapie",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "12-09": [
+    {
+      "name": "Sfânta Prorociță Ana, mama Prorocului Samuel",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "12-10": [
+    {
+      "name": "Sfântul Mucenic Evgraf",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "12-11": [
+    {
+      "name": "Sfântul Cuvios Daniil Stâlpnicul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "12-12": [
+    {
+      "name": "Sfântul Ierarh Spiridon, Episcopul Trimitundei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "12-13": [
+    {
+      "name": "Sfântul Ierarh Dosoftei, Mitropolitul Moldovei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "12-14": [
+    {
+      "name": "Sfântul Mucenic Apolonie",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "12-15": [
+    {
+      "name": "Sfântul Sfințit Mucenic Elefterie, Episcopul Iliriei",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "12-16": [
+    {
+      "name": "Sfânta Teofana Împărăteasa",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "12-17": [
+    {
+      "name": "Sfântul Proroc Daniel și Sfinții trei tineri Anania, Azaria și Misail",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "12-18": [
+    {
+      "name": "Sfântul Cuvios Daniil Sihastrul",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "12-19": [
+    {
+      "name": "Sfânta Cuvioasă Muceniță Evloghia de la Samurcășești",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "12-20": [
+    {
+      "name": "Sfântul Cuvios Serafim cel Răbdător de la Sâmbăta de Sus",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "12-21": [
+    {
+      "name": "Sfânta Muceniță Iuliana din Nicomidia",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "12-22": [
+    {
+      "name": "Sfântul Ierarh Petru Movilă, Mitropolitul Kievului",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "12-23": [
+    {
+      "name": "Sfânta Cuvioasă Antonina de la Tismana",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "12-24": [
+    {
+      "name": "Sfânta Muceniță Eugenia",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "12-25": [
+    {
+      "name": "Nașterea Domnului (Crăciunul)",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "12-26": [
+    {
+      "name": "Sfântul Cuvios Nicodim de la Tismana",
+      "source_type": "saint",
+      "type": "saint"
+    },
+    {
+      "name": "Soborul Maicii Domnului",
+      "source_type": "fete",
+      "type": "fete"
+    }
+  ],
+  "12-27": [
+    {
+      "name": "Ștefan",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ștefania",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ștefana",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Istvan",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Fănel",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ștefănel",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Ștefănuț",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Fane",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Fănica",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Fănuța",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Fana",
+      "source_type": "prenom",
+      "type": "prenom"
+    },
+    {
+      "name": "Sfântul Apostol, Întâiul Mucenic și Arhidiacon Ștefan",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "12-28": [
+    {
+      "name": "Sfântul Simon Izvorâtorul de mir, ctitorul Mănăstirii Simonos Petras",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "12-29": [
+    {
+      "name": "Sfântul Cuvios Marcel",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ],
+  "12-30": [
+    {
+      "name": "Sfânta Muceniță Anisia fecioara",
+      "source_type": "sainte",
+      "type": "sainte"
+    }
+  ],
+  "12-31": [
+    {
+      "name": "Sfântul Mucenic Hermes",
+      "source_type": "saint",
+      "type": "saint"
+    }
+  ]
+}

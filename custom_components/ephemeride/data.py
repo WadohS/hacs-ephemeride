@@ -18,6 +18,7 @@ from .const import (
     FEMALE_SUFFIX_HINTS,
     MALE_SUFFIX_EXCEPTIONS,
     SAINT_PREFIX_KEYWORDS,
+    UNKNOWN_STATE,
 )
 
 
@@ -52,7 +53,7 @@ def normalize_entry(raw_entry: object, language: str) -> dict[str, str | None]:
 
     category = classify_entry(name, raw_type, language)
     return {
-        "name": name or "Inconnu",
+        "name": name or (UNKNOWN_STATE[language] if language in {"pl", "ro"} else "Inconnu"),
         "raw_type": raw_type,
         "category": category,
     }
@@ -107,6 +108,8 @@ def guess_untyped_category(name: str, language: str) -> str:
 
 def build_day_payload(raw_entries: list[object], language: str) -> dict[str, object]:
     """Build typed payload and category splits for a day."""
+    # Localize the new locale without changing existing locales' fallback values.
+    unknown = UNKNOWN_STATE[language] if language in {"pl", "ro"} else "Inconnu"
     entries = [normalize_entry(entry, language) for entry in raw_entries if entry]
     names = [entry["name"] for entry in entries[:5]]
 
@@ -117,7 +120,7 @@ def build_day_payload(raw_entries: list[object], language: str) -> dict[str, obj
             "entries": category_entries[:5],
             "names": [entry["name"] for entry in category_entries[:5]],
             "count": len(category_entries),
-            "first": category_entries[0]["name"] if category_entries else "Inconnu",
+            "first": category_entries[0]["name"] if category_entries else unknown,
             "first_type": category_entries[0]["raw_type"] if category_entries else None,
         }
 
@@ -125,7 +128,7 @@ def build_day_payload(raw_entries: list[object], language: str) -> dict[str, obj
         "entries": entries[:5],
         "names": names,
         "count": len(entries),
-        "first": entries[0]["name"] if entries else "Inconnu",
+        "first": entries[0]["name"] if entries else unknown,
         "first_type": entries[0]["raw_type"] if entries else None,
         "by_category": by_category,
     }

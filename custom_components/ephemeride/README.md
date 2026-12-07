@@ -8,7 +8,7 @@ This directory contains the Home Assistant custom component for `ephemeride`.
 
 - exposes `sensor.saints_du_jour`
 - exposes category sensors for saints, female saints, feasts, religious dates, given names and others
-- supports six language datasets
+- supports eight language datasets, including Polish (`pl`) and Romanian (`ro`)
 - lets the user change language from the UI
 - reloads automatically after an options change
 
@@ -44,4 +44,4 @@ The coordinator normalizes all formats before exposing sensor data and classifyi
 
 ## Version
 
-Current component version: `1.4.7`
+Current component version: `1.4.9`

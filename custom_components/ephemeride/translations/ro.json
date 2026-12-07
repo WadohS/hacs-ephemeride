@@ -1,0 +1,30 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configurare Éphéméride",
+        "description": "Alegeți limba calendarului sfinților, sărbătorilor și zilelor onomastice",
+        "data": {
+          "language": "Limba"
+        }
+      }
+    },
+    "error": {
+      "unknown": "Eroare necunoscută"
+    },
+    "abort": {
+      "single_instance_allowed": "Este permisă o singură instanță a integrării"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opțiuni Éphéméride",
+        "description": "Schimbați limba calendarului sfinților, sărbătorilor și zilelor onomastice",
+        "data": {
+          "language": "Limba"
+        }
+      }
+    }
+  }
+}

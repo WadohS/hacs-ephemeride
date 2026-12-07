@@ -15,6 +15,8 @@ VALIDATORS = (
     "validate_spanish_name_days.py",
     "validate_italian_name_days.py",
     "validate_portuguese_name_days.py",
+    "validate_polish_name_days.py",
+    "validate_romanian_name_days.py",
 )
 
 
@@ -31,7 +33,7 @@ def main() -> int:
     if failed:
         print("Name-day validation failed.", flush=True)
         return 1
-    print("All six language calendars and regression tests passed.", flush=True)
+    print("All language calendars and regression tests passed.", flush=True)
     return 0
 
 

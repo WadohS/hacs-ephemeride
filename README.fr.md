@@ -1,6 +1,6 @@
 # Éphéméride - Intégration Home Assistant
 
-Français | [English](README.md)
+Français | [English](README.md) | [Polski](README.pl.md) | [Română](README.ro.md)
 
 [![GitHub Release][releases-shield]][releases]
 [![GitHub Activity][commits-shield]][commits]
@@ -13,7 +13,7 @@ _Intégration Home Assistant qui expose les commémorations visibles du jour ave
 
 **Éphéméride** est une intégration personnalisée **HACS** pour les **fêtes des
 prénoms**, le **saint du jour** et les commémorations d'aujourd'hui et de demain,
-en français, anglais, allemand, espagnol, italien et portugais. Ses calendriers
+en français, anglais, allemand, espagnol, italien, portugais, polonais et roumain. Ses calendriers
 locaux alimentent les tableaux de bord et automatisations Home Assistant, avec
 des traditions documentées (*name days*, *Namenstage*, *onomástica*, *onomastico*).
 
@@ -62,6 +62,8 @@ Chaque capteur de catégorie affiche la liste filtrée du jour, limitée à 5 en
 - Espagnol (`es`)
 - Italien (`it`)
 - Portugais (`pt`)
+- Polonais (`pl`) — Polski, avec un calendrier local d'imieniny
+- Roumain (`ro`) — Română, commémorations orthodoxes roumaines et fêtes des prénoms
 
 ## Installation
 
@@ -175,13 +177,35 @@ automation:
 - Vérification hors ligne : `python3 scripts/validate_portuguese_name_days.py`
 - Référence portugaise ; jours onomastiques explicites distingués des rattachements mariaux documentés
 
-### Bilan des six calendriers de prénoms
+### Onomastique roumaine
+
+- Sélectionner **Română** dans les options ; configuration et titres des sept capteurs traduits.
+- 366 dates avec commémorations sourcées et sélection de prénoms explicitement attestés ; liste onomastique non exhaustive.
+- Pâques orthodoxe, Florii et ses prénoms floraux, Ascension et Pentecôte calculés chaque année, indépendamment des fêtes catholiques.
+- [Guide en roumain](README.ro.md) · [Sources, méthode et limites](docs/romanian-name-days-audit.md)
+
+### Imieniny polonais
+
+- [Guide en polonais](README.pl.md) et [bilan, sources et limites du calendrier](docs/polish-name-days-audit.md)
+- 366 dates, 720 associations prénom/date et 8 fêtes fixes sélectionnées, au format JSON typé existant
+- Sélectionner **Polski** dans les options ; configuration, noms des capteurs et libellés des fêtes mobiles traduits
+- Vérification hors ligne : `python3 scripts/validate_polish_name_days.py`
+- Les imieniny sont classés comme prénoms, pas comme une liste exhaustive de saints ; limite d'affichage à cinq noms conservée
+
+### Bilan des six calendriers initiaux
 
 - [Résultats consolidés, conventions et incertitudes restantes](docs/name-days-overview.md)
 - Tous les validateurs et tests hors ligne : `python3 scripts/validate_name_days.py`
 - Passes d'enrichissement documentées, sans prétendre à un audit historique exhaustif
 
 ## Changelog
+
+### Version 1.4.9
+- Ajout du calendrier polonais (`pl`), des traductions de l'interface et des noms des capteurs.
+- Dates polonaises de l'Ascension et du Christ-Roi, sans changement des calendriers des autres langues.
+- Ajout du calendrier roumain (`ro`), des traductions de l'interface et des noms des capteurs.
+- Calcul des fêtes mobiles orthodoxes roumaines, des prénoms de Florii et du report des saints du 29 février en année commune.
+- Sources et limites documentées ; validation des huit calendriers avec 116 tests de régression réussis.
 
 ### Version 1.4.8
 - Ajout de 235 associations prénom/date documentées : anglais (79), allemand (69), italien (40), espagnol (33) et portugais (14).
