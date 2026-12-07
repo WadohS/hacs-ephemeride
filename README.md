@@ -133,7 +133,19 @@ automation:
 - Converted entries use `name` and `type`, and keep `source_type` when the original file already carried a business-specific label
 - All shipped language files are now stored as explicit typed objects
 
+### French name-day audit
+
+- [Annual review and sources for additions (French)](docs/french-name-days-audit.md)
+- Offline checks: `python3 scripts/validate_french_name_days.py`
+- Regression tests: `python3 -m unittest discover -s tests -v`
+
 ## Changelog
+
+### Version 1.4.7
+- Add Ambre on 7 December and 86 source-backed French name-day entries across 64 dates
+- Remove three misplaced name-day entries from 29 February while keeping their attested dates
+- Document the annual French calendar audit, remaining uncertainties, and per-addition sources
+- Add offline calendar validation and 10 regression tests without changing entity IDs
 
 ### Version 1.4.6
 - Keep Bertille only on 6 November in the French name-day calendar

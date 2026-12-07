@@ -133,7 +133,19 @@ automation:
 - Les entrées converties utilisent `name` et `type`, avec `source_type` conservé si le fichier d'origine portait déjà une information métier
 - Tous les fichiers de langue fournis sont maintenant stockés comme objets typés explicites
 
+### Audit des prénoms français
+
+- [Rapport annuel et sources des ajouts](docs/french-name-days-audit.md)
+- Vérification hors ligne : `python3 scripts/validate_french_name_days.py`
+- Tests de régression : `python3 -m unittest discover -s tests -v`
+
 ## Changelog
+
+### Version 1.4.7
+- Ajout d'Ambre le 7 décembre et de 86 entrées de prénoms français sourcées sur 64 dates
+- Retrait de trois entrées mal placées au 29 février, conservées à leurs dates attestées
+- Documentation de l'audit annuel français, des incertitudes restantes et des sources de chaque ajout
+- Ajout d'une validation hors ligne et de 10 tests de régression sans changement des identifiants d'entité
 
 ### Version 1.4.6
 - Conserve Bertille uniquement le 6 novembre dans le calendrier francais des prenoms du jour
